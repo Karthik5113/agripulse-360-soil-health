@@ -1,0 +1,262 @@
+[
+  {
+    "id": "report_1780594869375",
+    "timestamp": "2026-06-04T17:41:09.375Z",
+    "location": "Belagavi",
+    "soilType": "Black Soil",
+    "soil_condition": "Needs Improvement",
+    "confidence": 100,
+    "report": {
+      "soil_condition": "Needs Improvement",
+      "confidence": 100,
+      "findings": {
+        "nutrient_depletion_risk": "Medium",
+        "moisture_stress_risk": "Low",
+        "waterlogging_risk": "High"
+      },
+      "reasoning": [
+        "Rice was grown previously, which has a high nutrient extraction level (+3 risk).",
+        "Last harvest performance was Very Good (+1 risk). High harvest yields indicate high nutrient extraction, but suggest baseline fertile soil conditions.",
+        "Nutrient replenishment: Organic Manure was applied (+1 risk). Organic Manure replenishes long-term organic carbon and improves soil structure.",
+        "Land cultivated continuously for 1–2 Years (+0 risk). Newly cultivated land has relatively fresh nutrient profiles.",
+        "--- Laboratory override applied ---",
+        "Soil test shows Alkalinity (pH: 7.9). Alkaline soils reduce micronutrient availability.",
+        "Soil Organic Carbon is moderate at 0.51%. Favourable but needs organic supplementation.",
+        "Lab NPK values are within sufficient ranges (N:500, P:50, K:200 kg/ha)."
+      ],
+      "strengths": [
+        "Excellent moisture retention capability",
+        "High clay content with high nutrient holding capacity",
+        "High standing water capacity suitable for wetland rice crops.",
+        "Beneficial temperature transition for Kharif & Rabi"
+      ],
+      "recommendations": [
+        "Priority 1: Incorporate Crop Residues - Avoid burning crop stubble; instead, shred and mix residues back into the soil to decompose.",
+        "Priority 2: Practice Crop Rotation - Rotate deep-rooted crops with shallow-rooted crops to balance nutrient extraction across soil layers.",
+        "Priority 3: Use Biofertilizers - Apply Azotobacter or Rhizobium cultures to enhance natural nitrogen fixation.",
+        "Priority 4: Create Raised Planting Beds - Cultivate crops on ridges or raised beds to keep root systems elevated above saturated soil.",
+        "Priority 5: Improve Drainage Channels - Excavate peripheral drainage ditches to steer excess water away from the cultivated field."
+      ],
+      "suitable_crops": [
+        {
+          "crop": "Sugarcane",
+          "suitability": 95,
+          "reason": "Heavy crop water demand is met by continuous irrigation access."
+        },
+        {
+          "crop": "Rice",
+          "suitability": 92,
+          "reason": "Sowing Rice again violates crop rotation, increasing pest and disease risks."
+        },
+        {
+          "crop": "Cotton",
+          "suitability": 40,
+          "reason": "Deep black cotton soils have strong moisture hold needed for cotton lint maturation."
+        },
+        {
+          "crop": "Vegetables",
+          "suitability": 33,
+          "reason": "Matches soil characteristics and water profiles."
+        }
+      ],
+      "basedOn": [
+        "Location Details",
+        "Soil Type",
+        "Drainage Behaviour",
+        "Previous Crop",
+        "Harvest Performance",
+        "Fertilizer History",
+        "Water Availability",
+        "Cultivation Duration",
+        "Lab Test Values",
+        "pH Data",
+        "NPK Data"
+      ],
+      "missing": []
+    },
+    "inputs": {
+      "location": "Belagavi",
+      "soilType": "Black Soil",
+      "drainage": "Water remains for 2+ days",
+      "previousCrop": "Rice",
+      "harvestPerformance": "Very Good",
+      "nutrientReplenishment": "Organic Manure",
+      "waterAvailability": "Can Irrigate Anytime",
+      "cultivationDuration": "1–2 Years",
+      "labValues": {
+        "pH": "7.9",
+        "OC": "0.51",
+        "N": "500",
+        "P": "50",
+        "K": "200"
+      }
+    }
+  },
+  {
+    "id": "report_1780594797641",
+    "timestamp": "2026-06-04T17:39:57.641Z",
+    "location": "Belagavi",
+    "soilType": "Black Soil",
+    "soil_condition": "Needs Improvement",
+    "confidence": 80,
+    "report": {
+      "soil_condition": "Needs Improvement",
+      "confidence": 80,
+      "findings": {
+        "nutrient_depletion_risk": "Medium",
+        "moisture_stress_risk": "Low",
+        "waterlogging_risk": "High"
+      },
+      "reasoning": [
+        "Rice was grown previously, which has a high nutrient extraction level (+3 risk).",
+        "Last harvest performance was Very Good (+1 risk). High harvest yields indicate high nutrient extraction, but suggest baseline fertile soil conditions.",
+        "Nutrient replenishment: Organic Manure was applied (+1 risk). Organic Manure replenishes long-term organic carbon and improves soil structure.",
+        "Land cultivated continuously for 1–2 Years (+0 risk). Newly cultivated land has relatively fresh nutrient profiles."
+      ],
+      "strengths": [
+        "Excellent moisture retention capability",
+        "High clay content with high nutrient holding capacity",
+        "High standing water capacity suitable for wetland rice crops.",
+        "Beneficial temperature transition for Kharif & Rabi"
+      ],
+      "recommendations": [
+        "Priority 1: Incorporate Crop Residues - Avoid burning crop stubble; instead, shred and mix residues back into the soil to decompose.",
+        "Priority 2: Practice Crop Rotation - Rotate deep-rooted crops with shallow-rooted crops to balance nutrient extraction across soil layers.",
+        "Priority 3: Use Biofertilizers - Apply Azotobacter or Rhizobium cultures to enhance natural nitrogen fixation.",
+        "Priority 4: Create Raised Planting Beds - Cultivate crops on ridges or raised beds to keep root systems elevated above saturated soil.",
+        "Priority 5: Improve Drainage Channels - Excavate peripheral drainage ditches to steer excess water away from the cultivated field."
+      ],
+      "suitable_crops": [
+        {
+          "crop": "Sugarcane",
+          "suitability": 95,
+          "reason": "Heavy crop water demand is met by continuous irrigation access."
+        },
+        {
+          "crop": "Rice",
+          "suitability": 92,
+          "reason": "Sowing Rice again violates crop rotation, increasing pest and disease risks."
+        },
+        {
+          "crop": "Cotton",
+          "suitability": 40,
+          "reason": "Deep black cotton soils have strong moisture hold needed for cotton lint maturation."
+        },
+        {
+          "crop": "Vegetables",
+          "suitability": 33,
+          "reason": "Matches soil characteristics and water profiles."
+        }
+      ],
+      "basedOn": [
+        "Location Details",
+        "Soil Type",
+        "Drainage Behaviour",
+        "Previous Crop",
+        "Harvest Performance",
+        "Fertilizer History",
+        "Water Availability",
+        "Cultivation Duration"
+      ],
+      "missing": [
+        "Lab Test Values",
+        "pH Data",
+        "NPK Data"
+      ]
+    },
+    "inputs": {
+      "location": "Belagavi",
+      "soilType": "Black Soil",
+      "drainage": "Water remains for 2+ days",
+      "previousCrop": "Rice",
+      "harvestPerformance": "Very Good",
+      "nutrientReplenishment": "Organic Manure",
+      "waterAvailability": "Can Irrigate Anytime",
+      "cultivationDuration": "1–2 Years",
+      "labValues": null
+    }
+  },
+  {
+    "id": "report_1780594692482",
+    "timestamp": "2026-06-04T17:38:12.482Z",
+    "location": "Belagavi",
+    "soilType": "Black Soil",
+    "soil_condition": "Moderate",
+    "confidence": 80,
+    "report": {
+      "soil_condition": "Moderate",
+      "confidence": 80,
+      "findings": {
+        "nutrient_depletion_risk": "Medium",
+        "moisture_stress_risk": "Low",
+        "waterlogging_risk": "Medium"
+      },
+      "reasoning": [
+        "Rice was grown previously, which has a high nutrient extraction level (+3 risk).",
+        "Last harvest performance was Good (+1 risk). Good harvest yields indicate normal nutrient extraction and healthy baseline fertility.",
+        "Nutrient replenishment: Organic Manure was applied (+1 risk). Organic Manure replenishes long-term organic carbon and improves soil structure.",
+        "Land cultivated continuously for 3–5 Years (+1 risk). Medium-term cultivation begins to tap into native soil nutrient reserves."
+      ],
+      "strengths": [
+        "Excellent moisture retention capability",
+        "High clay content with high nutrient holding capacity",
+        "Rapid drainage reduces stagnant surface root rot.",
+        "Beneficial temperature transition for Kharif & Rabi"
+      ],
+      "recommendations": [
+        "Priority 1: Incorporate Crop Residues - Avoid burning crop stubble; instead, shred and mix residues back into the soil to decompose.",
+        "Priority 2: Practice Crop Rotation - Rotate deep-rooted crops with shallow-rooted crops to balance nutrient extraction across soil layers.",
+        "Priority 3: Use Biofertilizers - Apply Azotobacter or Rhizobium cultures to enhance natural nitrogen fixation.",
+        "Priority 4: Monitor Drainage after Heavy Rains - Ensure temporary channels are clear of debris to prevent standing water."
+      ],
+      "suitable_crops": [
+        {
+          "crop": "Cotton",
+          "suitability": 95,
+          "reason": "Deep black cotton soils have strong moisture hold needed for cotton lint maturation."
+        },
+        {
+          "crop": "Maize",
+          "suitability": 82,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Vegetables",
+          "suitability": 73,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Pulses",
+          "suitability": 73,
+          "reason": "Matches soil characteristics and water profiles."
+        }
+      ],
+      "basedOn": [
+        "Location Details",
+        "Soil Type",
+        "Drainage Behaviour",
+        "Previous Crop",
+        "Harvest Performance",
+        "Fertilizer History",
+        "Water Availability",
+        "Cultivation Duration"
+      ],
+      "missing": [
+        "Lab Test Values",
+        "pH Data",
+        "NPK Data"
+      ]
+    },
+    "inputs": {
+      "location": "Belagavi",
+      "soilType": "Black Soil",
+      "drainage": "Water disappears completely",
+      "previousCrop": "Rice",
+      "harvestPerformance": "Good",
+      "nutrientReplenishment": "Organic Manure",
+      "waterAvailability": "Can Irrigate Anytime",
+      "cultivationDuration": "3–5 Years",
+      "labValues": null
+    }
+  }
+]

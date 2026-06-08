@@ -1,0 +1,168 @@
+{
+  "base_crop_list": [
+    "Banana", "Barley", "Blackgram (Urad)", "Castor", "Chickpea (Gram)", "Chili (Chilli)", 
+    "Coconut", "Coffee", "Cotton", "Garlic", "Ginger", "Groundnut", "Jute", "Maize", 
+    "Mango", "Mungbean (Green Gram)", "Mustard", "Onion", "Pearl Millet (Bajra)", "Pigeonpea (Tur)", 
+    "Potato", "Pulses (General)", "Ragi (Finger Millet)", "Rice", "Sesame (Til)", "Sorghum (Jowar)", 
+    "Soybean", "Sugarcane", "Sunflower", "Tea", "Tobacco", "Tomato", "Turmeric", 
+    "Vegetables (General)", "Wheat"
+  ],
+  "soil_compatibility": {
+    "Black Cotton Soil": {
+      "Banana": 1.1, "Barley": 0.8, "Blackgram (Urad)": 1.0, "Castor": 0.9, "Chickpea (Gram)": 1.1, "Chili (Chilli)": 0.8,
+      "Coconut": 0.6, "Coffee": 0.3, "Cotton": 1.4, "Garlic": 0.8, "Ginger": 0.5, "Groundnut": 0.5, "Jute": 0.8, "Maize": 0.9,
+      "Mango": 0.8, "Mungbean (Green Gram)": 1.0, "Mustard": 0.9, "Onion": 0.7, "Pearl Millet (Bajra)": 0.8, "Pigeonpea (Tur)": 1.1,
+      "Potato": 0.6, "Pulses (General)": 1.0, "Ragi (Finger Millet)": 0.6, "Rice": 0.7, "Sesame (Til)": 0.8, "Sorghum (Jowar)": 1.1,
+      "Soybean": 1.2, "Sugarcane": 1.1, "Sunflower": 1.0, "Tea": 0.2, "Tobacco": 0.9, "Tomato": 0.8, "Turmeric": 0.6,
+      "Vegetables (General)": 0.7, "Wheat": 1.1
+    },
+    "Red Loam": {
+      "Banana": 0.9, "Barley": 1.0, "Blackgram (Urad)": 1.1, "Castor": 1.1, "Chickpea (Gram)": 1.0, "Chili (Chilli)": 1.2,
+      "Coconut": 0.9, "Coffee": 1.1, "Cotton": 0.8, "Garlic": 1.0, "Ginger": 1.1, "Groundnut": 1.2, "Jute": 0.9, "Maize": 1.1,
+      "Mango": 1.1, "Mungbean (Green Gram)": 1.1, "Mustard": 0.9, "Onion": 1.1, "Pearl Millet (Bajra)": 1.1, "Pigeonpea (Tur)": 1.2,
+      "Potato": 1.0, "Pulses (General)": 1.1, "Ragi (Finger Millet)": 1.2, "Rice": 0.5, "Sesame (Til)": 1.1, "Sorghum (Jowar)": 1.0,
+      "Soybean": 1.0, "Sugarcane": 0.8, "Sunflower": 1.0, "Tea": 0.8, "Tobacco": 0.8, "Tomato": 1.1, "Turmeric": 1.1,
+      "Vegetables (General)": 1.1, "Wheat": 1.0
+    },
+    "Sandy Loam": {
+      "Banana": 0.8, "Barley": 0.9, "Blackgram (Urad)": 1.0, "Castor": 1.1, "Chickpea (Gram)": 0.9, "Chili (Chilli)": 1.1,
+      "Coconut": 1.0, "Coffee": 0.8, "Cotton": 0.7, "Garlic": 1.1, "Ginger": 1.2, "Groundnut": 1.2, "Jute": 0.8, "Maize": 0.9,
+      "Mango": 1.0, "Mungbean (Green Gram)": 1.0, "Mustard": 1.0, "Onion": 1.2, "Pearl Millet (Bajra)": 1.2, "Pigeonpea (Tur)": 1.0,
+      "Potato": 1.2, "Pulses (General)": 1.0, "Ragi (Finger Millet)": 1.1, "Rice": 0.3, "Sesame (Til)": 1.2, "Sorghum (Jowar)": 0.9,
+      "Soybean": 0.8, "Sugarcane": 0.6, "Sunflower": 0.9, "Tea": 0.6, "Tobacco": 0.9, "Tomato": 1.1, "Turmeric": 1.2,
+      "Vegetables (General)": 1.1, "Wheat": 0.8
+    },
+    "Clay Loam": {
+      "Banana": 1.2, "Barley": 1.1, "Blackgram (Urad)": 0.9, "Castor": 0.9, "Chickpea (Gram)": 1.0, "Chili (Chilli)": 0.9,
+      "Coconut": 0.8, "Coffee": 0.5, "Cotton": 1.0, "Garlic": 0.9, "Ginger": 0.8, "Groundnut": 0.7, "Jute": 1.1, "Maize": 1.0,
+      "Mango": 0.9, "Mungbean (Green Gram)": 0.9, "Mustard": 0.9, "Onion": 0.8, "Pearl Millet (Bajra)": 0.9, "Pigeonpea (Tur)": 0.9,
+      "Potato": 0.8, "Pulses (General)": 0.9, "Ragi (Finger Millet)": 0.8, "Rice": 1.1, "Sesame (Til)": 0.9, "Sorghum (Jowar)": 0.9,
+      "Soybean": 1.1, "Sugarcane": 1.1, "Sunflower": 1.1, "Tea": 0.4, "Tobacco": 0.9, "Tomato": 0.9, "Turmeric": 0.8,
+      "Vegetables (General)": 0.9, "Wheat": 1.1
+    },
+    "Alluvial Soil": {
+      "Banana": 1.2, "Barley": 1.2, "Blackgram (Urad)": 1.1, "Castor": 1.0, "Chickpea (Gram)": 1.1, "Chili (Chilli)": 1.2,
+      "Coconut": 1.0, "Coffee": 0.6, "Cotton": 1.0, "Garlic": 1.2, "Ginger": 1.1, "Groundnut": 0.9, "Jute": 1.3, "Maize": 1.2,
+      "Mango": 1.1, "Mungbean (Green Gram)": 1.1, "Mustard": 1.2, "Onion": 1.2, "Pearl Millet (Bajra)": 1.0, "Pigeonpea (Tur)": 1.1,
+      "Potato": 1.2, "Pulses (General)": 1.1, "Ragi (Finger Millet)": 1.0, "Rice": 1.1, "Sesame (Til)": 1.1, "Sorghum (Jowar)": 1.1,
+      "Soybean": 1.1, "Sugarcane": 1.2, "Sunflower": 1.1, "Tea": 0.5, "Tobacco": 1.1, "Tomato": 1.2, "Turmeric": 1.1,
+      "Vegetables (General)": 1.3, "Wheat": 1.3
+    },
+    "Lateritic Soil": {
+      "Banana": 0.7, "Barley": 0.7, "Blackgram (Urad)": 0.9, "Castor": 0.9, "Chickpea (Gram)": 0.8, "Chili (Chilli)": 0.9,
+      "Coconut": 1.1, "Coffee": 1.2, "Cotton": 0.6, "Garlic": 0.7, "Ginger": 0.9, "Groundnut": 0.9, "Jute": 0.6, "Maize": 0.8,
+      "Mango": 1.1, "Mungbean (Green Gram)": 0.9, "Mustard": 0.7, "Onion": 0.8, "Pearl Millet (Bajra)": 1.0, "Pigeonpea (Tur)": 1.0,
+      "Potato": 0.7, "Pulses (General)": 0.9, "Ragi (Finger Millet)": 1.1, "Rice": 0.7, "Sesame (Til)": 0.9, "Sorghum (Jowar)": 0.9,
+      "Soybean": 0.8, "Sugarcane": 0.6, "Sunflower": 0.8, "Tea": 1.2, "Tobacco": 0.7, "Tomato": 0.8, "Turmeric": 0.9,
+      "Vegetables (General)": 0.8, "Wheat": 0.6
+    },
+    "Black Soil": {
+      "Banana": 1.1, "Barley": 0.8, "Blackgram (Urad)": 1.0, "Castor": 0.9, "Chickpea (Gram)": 1.1, "Chili (Chilli)": 0.8,
+      "Coconut": 0.6, "Coffee": 0.3, "Cotton": 1.3, "Garlic": 0.8, "Ginger": 0.5, "Groundnut": 0.5, "Jute": 0.8, "Maize": 0.9,
+      "Mango": 0.8, "Mungbean (Green Gram)": 1.0, "Mustard": 0.9, "Onion": 0.7, "Pearl Millet (Bajra)": 0.8, "Pigeonpea (Tur)": 1.1,
+      "Potato": 0.6, "Pulses (General)": 1.0, "Ragi (Finger Millet)": 0.6, "Rice": 0.7, "Sesame (Til)": 0.8, "Sorghum (Jowar)": 1.1,
+      "Soybean": 1.1, "Sugarcane": 1.0, "Sunflower": 1.0, "Tea": 0.2, "Tobacco": 0.9, "Tomato": 0.8, "Turmeric": 0.6,
+      "Vegetables (General)": 0.7, "Wheat": 1.0
+    },
+    "Red Soil": {
+      "Banana": 0.8, "Barley": 0.9, "Blackgram (Urad)": 1.0, "Castor": 1.1, "Chickpea (Gram)": 0.9, "Chili (Chilli)": 1.1,
+      "Coconut": 0.9, "Coffee": 1.0, "Cotton": 0.7, "Garlic": 0.9, "Ginger": 1.0, "Groundnut": 1.1, "Jute": 0.8, "Maize": 1.0,
+      "Mango": 1.1, "Mungbean (Green Gram)": 1.0, "Mustard": 0.8, "Onion": 1.0, "Pearl Millet (Bajra)": 1.1, "Pigeonpea (Tur)": 1.1,
+      "Potato": 0.9, "Pulses (General)": 1.0, "Ragi (Finger Millet)": 1.1, "Rice": 0.4, "Sesame (Til)": 1.0, "Sorghum (Jowar)": 1.0,
+      "Soybean": 0.9, "Sugarcane": 0.7, "Sunflower": 0.9, "Tea": 0.8, "Tobacco": 0.8, "Tomato": 1.0, "Turmeric": 1.0,
+      "Vegetables (General)": 0.9, "Wheat": 0.8
+    },
+    "Loamy Soil": {
+      "Banana": 1.2, "Barley": 1.1, "Blackgram (Urad)": 1.1, "Castor": 1.1, "Chickpea (Gram)": 1.1, "Chili (Chilli)": 1.2,
+      "Coconut": 1.0, "Coffee": 0.8, "Cotton": 1.0, "Garlic": 1.1, "Ginger": 1.1, "Groundnut": 1.1, "Jute": 1.1, "Maize": 1.1,
+      "Mango": 1.1, "Mungbean (Green Gram)": 1.1, "Mustard": 1.1, "Onion": 1.2, "Pearl Millet (Bajra)": 1.0, "Pigeonpea (Tur)": 1.1,
+      "Potato": 1.1, "Pulses (General)": 1.1, "Ragi (Finger Millet)": 1.0, "Rice": 0.8, "Sesame (Til)": 1.1, "Sorghum (Jowar)": 1.1,
+      "Soybean": 1.0, "Sugarcane": 1.0, "Sunflower": 1.1, "Tea": 0.7, "Tobacco": 1.0, "Tomato": 1.2, "Turmeric": 1.1,
+      "Vegetables (General)": 1.2, "Wheat": 1.1
+    },
+    "Sandy Soil": {
+      "Banana": 0.5, "Barley": 0.7, "Blackgram (Urad)": 0.8, "Castor": 1.0, "Chickpea (Gram)": 0.7, "Chili (Chilli)": 0.8,
+      "Coconut": 0.9, "Coffee": 0.4, "Cotton": 0.4, "Garlic": 0.8, "Ginger": 0.9, "Groundnut": 1.1, "Jute": 0.5, "Maize": 0.7,
+      "Mango": 0.7, "Mungbean (Green Gram)": 0.8, "Mustard": 0.8, "Onion": 0.9, "Pearl Millet (Bajra)": 1.1, "Pigeonpea (Tur)": 0.8,
+      "Potato": 1.0, "Pulses (General)": 0.8, "Ragi (Finger Millet)": 0.9, "Rice": 0.1, "Sesame (Til)": 1.1, "Sorghum (Jowar)": 0.8,
+      "Soybean": 0.6, "Sugarcane": 0.3, "Sunflower": 0.7, "Tea": 0.3, "Tobacco": 0.6, "Tomato": 0.8, "Turmeric": 0.9,
+      "Vegetables (General)": 0.8, "Wheat": 0.5
+    },
+    "Laterite Soil": {
+      "Banana": 0.7, "Barley": 0.7, "Blackgram (Urad)": 0.9, "Castor": 0.9, "Chickpea (Gram)": 0.8, "Chili (Chilli)": 0.9,
+      "Coconut": 1.1, "Coffee": 1.1, "Cotton": 0.6, "Garlic": 0.7, "Ginger": 0.9, "Groundnut": 0.9, "Jute": 0.6, "Maize": 0.8,
+      "Mango": 1.1, "Mungbean (Green Gram)": 0.9, "Mustard": 0.7, "Onion": 0.8, "Pearl Millet (Bajra)": 1.0, "Pigeonpea (Tur)": 1.0,
+      "Potato": 0.7, "Pulses (General)": 0.9, "Ragi (Finger Millet)": 1.0, "Rice": 0.7, "Sesame (Til)": 0.9, "Sorghum (Jowar)": 0.8,
+      "Soybean": 0.8, "Sugarcane": 0.6, "Sunflower": 0.8, "Tea": 1.1, "Tobacco": 0.7, "Tomato": 0.8, "Turmeric": 0.9,
+      "Vegetables (General)": 0.8, "Wheat": 0.6
+    },
+    "Not Sure": {
+      "Banana": 0.8, "Barley": 0.8, "Blackgram (Urad)": 0.8, "Castor": 0.8, "Chickpea (Gram)": 0.8, "Chili (Chilli)": 0.8,
+      "Coconut": 0.8, "Coffee": 0.8, "Cotton": 0.8, "Garlic": 0.8, "Ginger": 0.8, "Groundnut": 0.8, "Jute": 0.8, "Maize": 0.8,
+      "Mango": 0.8, "Mungbean (Green Gram)": 0.8, "Mustard": 0.8, "Onion": 0.8, "Pearl Millet (Bajra)": 0.8, "Pigeonpea (Tur)": 0.8,
+      "Potato": 0.8, "Pulses (General)": 0.8, "Ragi (Finger Millet)": 0.8, "Rice": 0.8, "Sesame (Til)": 0.8, "Sorghum (Jowar)": 0.8,
+      "Soybean": 0.8, "Sugarcane": 0.8, "Sunflower": 0.8, "Tea": 0.8, "Tobacco": 0.8, "Tomato": 0.8, "Turmeric": 0.8,
+      "Vegetables (General)": 0.8, "Wheat": 0.8
+    }
+  },
+  "drainage_compatibility": {
+    "Water disappears completely": {
+      "Banana": 0.6, "Barley": 1.1, "Blackgram (Urad)": 1.2, "Castor": 1.2, "Chickpea (Gram)": 1.2, "Chili (Chilli)": 1.1,
+      "Coconut": 1.1, "Coffee": 1.1, "Cotton": 1.1, "Garlic": 1.1, "Ginger": 1.2, "Groundnut": 1.2, "Jute": 0.7, "Maize": 1.1,
+      "Mango": 1.1, "Mungbean (Green Gram)": 1.2, "Mustard": 1.1, "Onion": 1.1, "Pearl Millet (Bajra)": 1.2, "Pigeonpea (Tur)": 1.2,
+      "Potato": 1.2, "Pulses (General)": 1.2, "Ragi (Finger Millet)": 1.2, "Rice": 0.3, "Sesame (Til)": 1.2, "Sorghum (Jowar)": 1.1,
+      "Soybean": 1.1, "Sugarcane": 0.6, "Sunflower": 1.1, "Tea": 1.2, "Tobacco": 1.1, "Tomato": 1.1, "Turmeric": 1.2,
+      "Vegetables (General)": 1.1, "Wheat": 1.1
+    },
+    "Some puddles remain": {
+      "Banana": 1.0, "Barley": 1.0, "Blackgram (Urad)": 1.0, "Castor": 1.0, "Chickpea (Gram)": 1.0, "Chili (Chilli)": 1.0,
+      "Coconut": 1.0, "Coffee": 0.9, "Cotton": 0.9, "Garlic": 1.0, "Ginger": 1.0, "Groundnut": 0.9, "Jute": 1.0, "Maize": 1.0,
+      "Mango": 1.0, "Mungbean (Green Gram)": 1.0, "Mustard": 1.0, "Onion": 1.0, "Pearl Millet (Bajra)": 1.0, "Pigeonpea (Tur)": 1.0,
+      "Potato": 0.9, "Pulses (General)": 1.0, "Ragi (Finger Millet)": 0.9, "Rice": 0.9, "Sesame (Til)": 1.0, "Sorghum (Jowar)": 1.0,
+      "Soybean": 1.0, "Sugarcane": 1.0, "Sunflower": 1.0, "Tea": 0.8, "Tobacco": 1.0, "Tomato": 1.0, "Turmeric": 1.0,
+      "Vegetables (General)": 1.0, "Wheat": 1.0
+    },
+    "Water remains for 2+ days": {
+      "Banana": 1.2, "Barley": 0.4, "Blackgram (Urad)": 0.3, "Castor": 0.3, "Chickpea (Gram)": 0.3, "Chili (Chilli)": 0.4,
+      "Coconut": 0.7, "Coffee": 0.2, "Cotton": 0.3, "Garlic": 0.4, "Ginger": 0.3, "Groundnut": 0.3, "Jute": 1.2, "Maize": 0.4,
+      "Mango": 0.6, "Mungbean (Green Gram)": 0.3, "Mustard": 0.3, "Onion": 0.4, "Pearl Millet (Bajra)": 0.3, "Pigeonpea (Tur)": 0.3,
+      "Potato": 0.3, "Pulses (General)": 0.3, "Ragi (Finger Millet)": 0.4, "Rice": 1.4, "Sesame (Til)": 0.3, "Sorghum (Jowar)": 0.4,
+      "Soybean": 0.4, "Sugarcane": 1.1, "Sunflower": 0.4, "Tea": 0.2, "Tobacco": 0.3, "Tomato": 0.4, "Turmeric": 0.3,
+      "Vegetables (General)": 0.4, "Wheat": 0.4
+    },
+    "Not Sure": {
+      "Banana": 0.8, "Barley": 0.8, "Blackgram (Urad)": 0.8, "Castor": 0.8, "Chickpea (Gram)": 0.8, "Chili (Chilli)": 0.8,
+      "Coconut": 0.8, "Coffee": 0.8, "Cotton": 0.8, "Garlic": 0.8, "Ginger": 0.8, "Groundnut": 0.8, "Jute": 0.8, "Maize": 0.8,
+      "Mango": 0.8, "Mungbean (Green Gram)": 0.8, "Mustard": 0.8, "Onion": 0.8, "Pearl Millet (Bajra)": 0.8, "Pigeonpea (Tur)": 0.8,
+      "Potato": 0.8, "Pulses (General)": 0.8, "Ragi (Finger Millet)": 0.8, "Rice": 0.8, "Sesame (Til)": 0.8, "Sorghum (Jowar)": 0.8,
+      "Soybean": 0.8, "Sugarcane": 0.8, "Sunflower": 0.8, "Tea": 0.8, "Tobacco": 0.8, "Tomato": 0.8, "Turmeric": 0.8,
+      "Vegetables (General)": 0.8, "Wheat": 0.8
+    }
+  },
+  "water_compatibility": {
+    "Can Irrigate Anytime": {
+      "Banana": 1.3, "Barley": 1.1, "Blackgram (Urad)": 0.9, "Castor": 1.0, "Chickpea (Gram)": 0.9, "Chili (Chilli)": 1.1,
+      "Coconut": 1.2, "Coffee": 1.1, "Cotton": 1.1, "Garlic": 1.1, "Ginger": 1.2, "Groundnut": 1.0, "Jute": 1.2, "Maize": 1.1,
+      "Mango": 1.1, "Mungbean (Green Gram)": 0.9, "Mustard": 1.1, "Onion": 1.1, "Pearl Millet (Bajra)": 0.9, "Pigeonpea (Tur)": 0.9,
+      "Potato": 1.1, "Pulses (General)": 0.9, "Ragi (Finger Millet)": 0.9, "Rice": 1.3, "Sesame (Til)": 0.9, "Sorghum (Jowar)": 0.9,
+      "Soybean": 1.0, "Sugarcane": 1.3, "Sunflower": 1.1, "Tea": 1.2, "Tobacco": 1.1, "Tomato": 1.1, "Turmeric": 1.2,
+      "Vegetables (General)": 1.1, "Wheat": 1.1
+    },
+    "Limited Water": {
+      "Banana": 0.7, "Barley": 1.0, "Blackgram (Urad)": 1.1, "Castor": 1.1, "Chickpea (Gram)": 1.1, "Chili (Chilli)": 0.9,
+      "Coconut": 0.8, "Coffee": 0.9, "Cotton": 0.9, "Garlic": 0.9, "Ginger": 0.9, "Groundnut": 1.1, "Jute": 0.8, "Maize": 0.9,
+      "Mango": 0.9, "Mungbean (Green Gram)": 1.1, "Mustard": 0.9, "Onion": 0.9, "Pearl Millet (Bajra)": 1.1, "Pigeonpea (Tur)": 1.1,
+      "Potato": 0.9, "Pulses (General)": 1.1, "Ragi (Finger Millet)": 1.1, "Rice": 0.6, "Sesame (Til)": 1.1, "Sorghum (Jowar)": 1.1,
+      "Soybean": 1.0, "Sugarcane": 0.7, "Sunflower": 0.9, "Tea": 0.8, "Tobacco": 0.9, "Tomato": 0.9, "Turmeric": 0.9,
+      "Vegetables (General)": 0.9, "Wheat": 0.9
+    },
+    "Rainfed Only": {
+      "Banana": 0.2, "Barley": 0.7, "Blackgram (Urad)": 1.2, "Castor": 1.1, "Chickpea (Gram)": 1.2, "Chili (Chilli)": 0.5,
+      "Coconut": 0.5, "Coffee": 0.5, "Cotton": 0.6, "Garlic": 0.5, "Ginger": 0.5, "Groundnut": 0.8, "Jute": 0.4, "Maize": 0.6,
+      "Mango": 0.7, "Mungbean (Green Gram)": 1.2, "Mustard": 0.7, "Onion": 0.5, "Pearl Millet (Bajra)": 1.2, "Pigeonpea (Tur)": 1.2,
+      "Potato": 0.5, "Pulses (General)": 1.2, "Ragi (Finger Millet)": 1.3, "Rice": 0.2, "Sesame (Til)": 1.2, "Sorghum (Jowar)": 1.2,
+      "Soybean": 0.9, "Sugarcane": 0.2, "Sunflower": 0.7, "Tea": 0.5, "Tobacco": 0.5, "Tomato": 0.5, "Turmeric": 0.5,
+      "Vegetables (General)": 0.5, "Wheat": 0.5
+    }
+  }
+}

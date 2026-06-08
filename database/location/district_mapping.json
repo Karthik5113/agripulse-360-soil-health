@@ -1,0 +1,112 @@
+{
+  "Belagavi": {
+    "district": "Belagavi",
+    "latitude": 15.8497,
+    "longitude": 74.4977,
+    "zone": "Northern Transition Zone",
+    "defaultSoil": "Black Cotton Soil",
+    "strengths": [
+      "Beneficial temperature transition for Kharif & Rabi cycles",
+      "Good water runoff profiles in hilly sector boundaries"
+    ]
+  },
+  "Bengaluru": {
+    "district": "Bengaluru",
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "zone": "Eastern Dry Zone",
+    "defaultSoil": "Red Loam",
+    "strengths": [
+      "Highly stable mild climate profile perfect for horticulture",
+      "Favourable natural topography preventing waterlogging accumulation"
+    ]
+  },
+  "Dharwad": {
+    "district": "Dharwad",
+    "latitude": 15.4589,
+    "longitude": 75.0078,
+    "zone": "Northern Transition Zone",
+    "defaultSoil": "Black Cotton Soil",
+    "strengths": [
+      "Optimal temperature window for cotton lint maturation",
+      "Highly stable agricultural soil structure with strong compaction resilience"
+    ]
+  },
+  "Mysore": {
+    "district": "Mysore",
+    "latitude": 12.2958,
+    "longitude": 76.6394,
+    "zone": "Southern Transition Zone",
+    "defaultSoil": "Clay Loam",
+    "strengths": [
+      "Balanced rainfed crop transition window",
+      "Excellent soil organic decomposition rate due to optimal humidity"
+    ]
+  },
+  "Mangaluru": {
+    "district": "Mangaluru",
+    "latitude": 12.9141,
+    "longitude": 74.8560,
+    "zone": "Coastal Zone",
+    "defaultSoil": "Lateritic Soil",
+    "strengths": [
+      "Extremely high rainfall infiltration rate",
+      "Acidic-neutral soil balance suitable for plantation cash crops (Cashew, Arecanut)"
+    ]
+  },
+  "Vijayapura": {
+    "district": "Vijayapura",
+    "latitude": 16.8302,
+    "longitude": 75.7100,
+    "zone": "Northern Dry Zone",
+    "defaultSoil": "Black Cotton Soil",
+    "strengths": [
+      "Mineral-rich deep clay base ensuring sustained crop nutrition",
+      "High heat unit accumulation ideal for dryland cereals (Sorghum, Bajra)"
+    ]
+  },
+  "Shimoga": {
+    "district": "Shimoga",
+    "latitude": 13.9299,
+    "longitude": 75.5681,
+    "zone": "Hilly Zone",
+    "defaultSoil": "Clay Loam",
+    "strengths": [
+      "Rich forest-fringe soil organic matter layer",
+      "High natural surface moisture abundance"
+    ]
+  },
+  "Hassan": {
+    "district": "Hassan",
+    "latitude": 13.0070,
+    "longitude": 76.1026,
+    "zone": "Southern Transition Zone",
+    "defaultSoil": "Red Loam",
+    "strengths": [
+      "Cooler climatic temperatures suitable for coffee and spice intercropping",
+      "Good soil aeration profile preventing root rot diseases"
+    ]
+  },
+  "Davanagere": {
+    "district": "Davanagere",
+    "latitude": 14.4644,
+    "longitude": 75.9218,
+    "zone": "Central Dry Zone",
+    "defaultSoil": "Red Loam",
+    "strengths": [
+      "Excellent sunlight exposure duration for C4 crops (Maize)",
+      "Balanced sand-clay composition offering good tillage structure"
+    ]
+  },
+  "Kalaburagi": {
+    "district": "Kalaburagi",
+    "latitude": 17.3297,
+    "longitude": 76.8343,
+    "zone": "Northern Dry Zone",
+    "defaultSoil": "Black Cotton Soil",
+    "strengths": [
+      "Calcium-rich deep black soils",
+      "Ideal thermal stress window for pulse crop node development (Pigeonpea)"
+    ]
+  }
+}

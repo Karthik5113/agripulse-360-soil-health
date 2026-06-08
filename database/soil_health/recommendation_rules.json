@@ -1,0 +1,39 @@
+{
+  "nutrient_depletion_rules": {
+    "High": [
+      { "priority": 1, "action": "Apply Organic Manure", "description": "Add 5-10 tons of well-decomposed farmyard manure or compost per acre to replenish soil organic carbon." },
+      { "priority": 2, "action": "Grow Pulse Crop", "description": "Incorporate nitrogen-fixing leguminous pulse crops (like Chickpea or Pigeonpea) in the next cultivation cycle." },
+      { "priority": 3, "action": "Improve Soil Organic Matter", "description": "Practice green manuring (sowing Sunnhemp or Dhaincha and ploughing it back) to enrich soil nutrients naturally." }
+    ],
+    "Medium": [
+      { "priority": 1, "action": "Incorporate Crop Residues", "description": "Avoid burning crop stubble; instead, shred and mix residues back into the soil to decompose." },
+      { "priority": 2, "action": "Practice Crop Rotation", "description": "Rotate deep-rooted crops with shallow-rooted crops to balance nutrient extraction across soil layers." },
+      { "priority": 3, "action": "Use Biofertilizers", "description": "Apply Azotobacter or Rhizobium cultures to enhance natural nitrogen fixation." }
+    ],
+    "Low": [
+      { "priority": 1, "action": "Maintain Balanced Fertilization", "description": "Continue applying a balanced mix of organic and inorganic fertilizers based on general crop recommendations." }
+    ]
+  },
+  "moisture_stress_rules": {
+    "High": [
+      { "priority": 1, "action": "Implement Drip Irrigation", "description": "Use micro-irrigation systems to deliver water directly to the plant root zones, saving water." },
+      { "priority": 2, "action": "Apply Organic Mulching", "description": "Spread a 2-3 inch layer of dry leaves or crop straw around plants to reduce soil evaporation." },
+      { "priority": 3, "action": "Cultivate Drought-Tolerant Varieties", "description": "Select short-duration and drought-hardy crop varieties recommended for dry regions." }
+    ],
+    "Medium": [
+      { "priority": 1, "action": "Adopt Conservation Tillage", "description": "Reduce tillage passes to maintain soil cover and preserve soil structure and moisture." },
+      { "priority": 2, "action": "Apply Compost to Improve Retention", "description": "Incorporate compost to increase the soil's water holding capacity." }
+    ],
+    "Low": []
+  },
+  "waterlogging_rules": {
+    "High": [
+      { "priority": 1, "action": "Create Raised Planting Beds", "description": "Cultivate crops on ridges or raised beds to keep root systems elevated above saturated soil." },
+      { "priority": 2, "action": "Improve Drainage Channels", "description": "Excavate peripheral drainage ditches to steer excess water away from the cultivated field." }
+    ],
+    "Medium": [
+      { "priority": 1, "action": "Monitor Drainage after Heavy Rains", "description": "Ensure temporary channels are clear of debris to prevent standing water." }
+    ],
+    "Low": []
+  }
+}

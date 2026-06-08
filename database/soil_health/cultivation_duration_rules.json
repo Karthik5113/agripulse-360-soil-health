@@ -1,0 +1,18 @@
+{
+  "1 Season": {
+    "depletion_impact": 0,
+    "description": "Growing the same crop for 1 season has minimal cumulative monoculture impact."
+  },
+  "2 Seasons": {
+    "depletion_impact": 1,
+    "description": "Growing the same crop for 2 consecutive seasons begins to tap into specific soil nutrient reserves."
+  },
+  "3 Seasons": {
+    "depletion_impact": 2,
+    "description": "Growing the same crop for 3 consecutive seasons causes steady monoculture depletion and increases pest build-up risk."
+  },
+  "4+ Seasons": {
+    "depletion_impact": 4,
+    "description": "Growing the same crop continuously for 4 or more seasons causes intense soil fatigue, specific nutrient depletion, and severe pest pressure."
+  }
+}

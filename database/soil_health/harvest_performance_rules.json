@@ -1,0 +1,22 @@
+{
+  "Very Good": {
+    "depletion_impact": 1,
+    "description": "High harvest yields indicate high nutrient extraction, but suggest baseline fertile soil conditions."
+  },
+  "Good": {
+    "depletion_impact": 1,
+    "description": "Good harvest yields indicate normal nutrient extraction and healthy baseline fertility."
+  },
+  "Average": {
+    "depletion_impact": 2,
+    "description": "Average harvest yields suggest moderate crop performance and gradual nutrient depletion."
+  },
+  "Poor": {
+    "depletion_impact": 3,
+    "description": "Poor harvest yields indicate potential soil nutrient fatigue and structural depletion."
+  },
+  "Very Poor": {
+    "depletion_impact": 3,
+    "description": "Very poor harvest yields strongly signal highly depleted or fatigued soil conditions."
+  }
+}

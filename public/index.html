@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soil Health Analysis - AgriPulse-360</title>
+  <meta name="description" content="Get an estimated soil health assessment and crop suitability report using simple questions. No scientific knowledge or lab test required.">
+  <!-- Google Fonts: Outfit & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Tesseract.js CDN for Client-Side OCR -->
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <!-- Application Controllers -->
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="app-container">
+    <!-- APP HEADER -->
+    <header class="app-header">
+      <div class="logo">
+        <span class="logo-icon">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22V12"></path>
+            <path d="M12 12C12 7.58172 8.41828 4 4 4C4 8.41828 7.58172 12 12 12Z"></path>
+            <path d="M12 12C12 7.58172 15.5817 4 20 4C20 8.41828 16.4183 12 12 12Z"></path>
+          </svg>
+        </span>
+        <span class="logo-text">AgriPulse-360</span>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <!-- ==================== SCREEN 1: INPUT PAGE ==================== -->
+      <section id="input-screen" class="screen active">
+        <div class="section-header">
+          <h1 id="main-title">Soil Health Analysis</h1>
+          <p class="subtitle">Answer a few simple questions to get an estimated soil health assessment.</p>
+        </div>
+
+        <form id="soil-form" onsubmit="handleFormSubmit(event)">
+          
+          <!-- 1. FARM LOCATION -->
+          <div class="form-card" id="location-card-container">
+            <h2 class="card-title">
+              <svg class="icon-svg" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              Farm Location
+            </h2>
+            
+            <div class="search-container" style="position: relative; margin-bottom: 8px;">
+              <input type="text" id="farm-location-search" class="form-control" 
+                     placeholder="Enter Village, Taluk, District, or Farm Location" 
+                     autocomplete="off" style="padding-left: 36px; background: url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2216%22 height=%2216%22 fill=%22%23795548%22 class=%22bi bi-search%22 viewBox=%220 0 16 16%22><path d=%22M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z%22/></svg>') no-repeat 12px center; background-size: 16px;">
+              <!-- Suggestion list container -->
+              <div id="location-suggestions" class="suggestions-dropdown hidden"></div>
+            </div>
+
+            <div class="current-location-trigger" style="margin-bottom: 12px;">
+              <button type="button" id="btn-use-current-location" class="btn-link" onclick="handleUseCurrentLocation()" style="display: flex; align-items: center; gap: 6px; padding: 0; font-size: 13px; font-weight: 600; color: var(--color-primary); cursor: pointer; border: none; background: none;">
+                <svg class="icon-svg" style="width: 14px; height: 14px;" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>
+                Use Current Location
+              </button>
+            </div>
+            
+            <div class="location-metadata" id="location-meta">
+              <div class="meta-item">
+                <span class="meta-label">Soil Zone:</span>
+                <span id="detected-soil-zone" class="meta-value">Northern Transition Zone</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Village/City:</span>
+                <span id="detected-village" class="meta-value">-</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Taluk:</span>
+                <span id="detected-taluk" class="meta-value">-</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">District:</span>
+                <span id="detected-district" class="meta-value">Belagavi</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">State:</span>
+                <span id="detected-state" class="meta-value">Karnataka</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Coordinates:</span>
+                <span id="detected-coords" class="meta-value">15.8497, 74.4977</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. SOIL TYPE -->
+          <div class="form-card">
+            <h2 class="card-title">
+              <svg class="icon-svg" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              Soil Type
+            </h2>
+            <p class="field-desc">Select the primary type of soil found in your field:</p>
+            <div class="soil-grid">
+              <input type="radio" name="soilType" id="soil-black-cotton" value="Black Cotton Soil" checked class="hidden-radio">
+              <label for="soil-black-cotton" class="soil-card-option">
+                <span class="soil-swatch swatch-black-cotton"></span>
+                <span class="soil-label">Black Cotton Soil</span>
+              </label>
+
+              <input type="radio" name="soilType" id="soil-red-loam" value="Red Loam" class="hidden-radio">
+              <label for="soil-red-loam" class="soil-card-option">
+                <span class="soil-swatch swatch-red-loam"></span>
+                <span class="soil-label">Red Loam</span>
+              </label>
+
+              <input type="radio" name="soilType" id="soil-sandy-loam" value="Sandy Loam" class="hidden-radio">
+              <label for="soil-sandy-loam" class="soil-card-option">
+                <span class="soil-swatch swatch-sandy-loam"></span>
+                <span class="soil-label">Sandy Loam</span>
+              </label>
+
+              <input type="radio" name="soilType" id="soil-clay-loam" value="Clay Loam" class="hidden-radio">
+              <label for="soil-clay-loam" class="soil-card-option">
+                <span class="soil-swatch swatch-clay-loam"></span>
+                <span class="soil-label">Clay Loam</span>
+              </label>
+
+              <input type="radio" name="soilType" id="soil-alluvial" value="Alluvial Soil" class="hidden-radio">
+              <label for="soil-alluvial" class="soil-card-option">
+                <span class="soil-swatch swatch-alluvial"></span>
+                <span class="soil-label">Alluvial Soil</span>
+              </label>
+
+              <input type="radio" name="soilType" id="soil-lateritic" value="Lateritic Soil" class="hidden-radio">
+              <label for="soil-lateritic" class="soil-card-option">
+                <span class="soil-swatch swatch-lateritic"></span>
+                <span class="soil-label">Lateritic Soil</span>
+              </label>
+
+              <input type="radio" name="soilType" id="soil-not-sure" value="Not Sure" class="hidden-radio">
+              <label for="soil-not-sure" class="soil-card-option">
+                <span class="soil-swatch swatch-not-sure"></span>
+                <span class="soil-label">Not Sure</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- 3. DRAINAGE BEHAVIOUR -->
+          <div class="form-card">
+            <h2 class="card-title">
+              <svg class="icon-svg" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-4.3-7-13-7-13S5 10.7 5 15a7 7 0 0 0 7 7z"/></svg>
+              Drainage Behaviour
+            </h2>
+            <p class="field-question">After heavy rain, what does your field look like the next morning?</p>
+            
+            <div class="options-vertical">
+              <label class="option-row">
+                <input type="radio" name="drainage" value="Water disappears completely" checked>
+                <span class="custom-radio"></span>
+                <span class="option-text" style="display: flex; align-items: center; gap: 8px;">
+                  <svg class="icon-svg" style="width: 16px; height: 16px; stroke: var(--color-success);" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-4.3-7-13-7-13S5 10.7 5 15a7 7 0 0 0 7 7z"/></svg>
+                  Water disappears completely
+                </span>
+              </label>
+
+              <label class="option-row">
+                <input type="radio" name="drainage" value="Some puddles remain">
+                <span class="custom-radio"></span>
+                <span class="option-text" style="display: flex; align-items: center; gap: 8px;">
+                  <svg class="icon-svg" style="width: 16px; height: 16px; stroke: var(--color-warning);" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+                  Some puddles remain
+                </span>
+              </label>
+
+              <label class="option-row">
+                <input type="radio" name="drainage" value="Water remains for 2+ days">
+                <span class="custom-radio"></span>
+                <span class="option-text" style="display: flex; align-items: center; gap: 8px;">
+                  <svg class="icon-svg" style="width: 16px; height: 16px; stroke: var(--color-danger);" viewBox="0 0 24 24"><path d="M2 6c.6 0 1.2-.2 1.6-.6L6 3.1l2.4 2.3c.4.4 1 .6 1.6.6s1.2-.2 1.6-.6L14 3.1l2.4 2.3c.4.4 1 .6 1.6.6s1.2-.2 1.6-.6L22 3.1M2 12c.6 0 1.2-.2 1.6-.6l2.4-2.3 2.4 2.3c.4.4 1 .6 1.6.6s1.2-.2 1.6-.6l2.4-2.3 2.4 2.3c.4.4 1 .6 1.6.6s1.2-.2 1.6-.6l2.4-2.3M2 18c.6 0 1.2-.2 1.6-.6l2.4-2.3 2.4 2.3c.4.4 1 .6 1.6.6s1.2-.2 1.6-.6l2.4-2.3 2.4 2.3c.4.4 1 .6 1.6.6s1.2-.2 1.6-.6l2.4-2.3"/></svg>
+                  Water remains for 2+ days
+                </span>
+              </label>
+
+              <label class="option-row">
+                <input type="radio" name="drainage" value="Not Sure">
+                <span class="custom-radio"></span>
+                <span class="option-text" style="display: flex; align-items: center; gap: 8px;">
+                  <svg class="icon-svg" style="width: 16px; height: 16px; stroke: var(--color-text-muted);" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3M12 17h.01"/></svg>
+                  Not Sure
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <!-- 4. PREVIOUS CROP -->
+          <div class="form-card">
+            <h2 class="card-title">
+              <svg class="icon-svg" viewBox="0 0 24 24"><path d="M12 22V12"></path><path d="M12 12C12 7.58172 8.41828 4 4 4C4 8.41828 7.58172 12 12 12Z"></path><path d="M12 12C12 7.58172 15.5817 4 20 4C20 8.41828 16.4183 12 12 12Z"></path></svg>
+              Previous Crop
+            </h2>
+            <p class="field-desc">Select the crop cultivated on this field in the last season:</p>
+            <div class="crop-select-container">
+              <div class="select-search-wrapper">
+                <svg class="icon-svg" style="width: 16px; height: 16px;" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                <input type="text" id="crop-search" placeholder="Search or select crop..." onfocus="showCropDropdown()" onkeyup="filterCrops()" readonly>
+                <div class="dropdown-arrow">▼</div>
+              </div>
+              <input type="hidden" name="previousCrop" id="selected-previous-crop" value="Rice">
+              
+              <ul id="crop-dropdown-list" class="crop-dropdown-list hidden">
+                <li onclick="selectCrop('Banana')">Banana</li>
+                <li onclick="selectCrop('Barley')">Barley</li>
+                <li onclick="selectCrop('Blackgram (Urad)')">Blackgram (Urad)</li>
+                <li onclick="selectCrop('Castor')">Castor</li>
+                <li onclick="selectCrop('Chickpea (Gram)')">Chickpea (Gram)</li>
+                <li onclick="selectCrop('Chili (Chilli)')">Chili (Chilli)</li>
+                <li onclick="selectCrop('Coconut')">Coconut</li>
+                <li onclick="selectCrop('Coffee')">Coffee</li>
+                <li onclick="selectCrop('Cotton')">Cotton</li>
+                <li onclick="selectCrop('Garlic')">Garlic</li>
+                <li onclick="selectCrop('Ginger')">Ginger</li>
+                <li onclick="selectCrop('Groundnut')">Groundnut</li>
+                <li onclick="selectCrop('Jute')">Jute</li>
+                <li onclick="selectCrop('Maize')">Maize</li>
+                <li onclick="selectCrop('Mango')">Mango</li>
+                <li onclick="selectCrop('Mungbean (Green Gram)')">Mungbean (Green Gram)</li>
+                <li onclick="selectCrop('Mustard')">Mustard</li>
+                <li onclick="selectCrop('Onion')">Onion</li>
+                <li onclick="selectCrop('Pearl Millet (Bajra)')">Pearl Millet (Bajra)</li>
+                <li onclick="selectCrop('Pigeonpea (Tur)')">Pigeonpea (Tur)</li>
+                <li onclick="selectCrop('Potato')">Potato</li>
+                <li onclick="selectCrop('Pulses (General)')">Pulses (General)</li>
+                <li onclick="selectCrop('Ragi (Finger Millet)')">Ragi (Finger Millet)</li>
+                <li onclick="selectCrop('Rice')">Rice</li>
+                <li onclick="selectCrop('Sesame (Til)')">Sesame (Til)</li>
+                <li onclick="selectCrop('Sorghum (Jowar)')">Sorghum (Jowar)</li>
+                <li onclick="selectCrop('Soybean')">Soybean</li>
+                <li onclick="selectCrop('Sugarcane')">Sugarcane</li>
+                <li onclick="selectCrop('Sunflower')">Sunflower</li>
+                <li onclick="selectCrop('Tea')">Tea</li>
+                <li onclick="selectCrop('Tobacco')">Tobacco</li>
+                <li onclick="selectCrop('Tomato')">Tomato</li>
+                <li onclick="selectCrop('Turmeric')">Turmeric</li>
+                <li onclick="selectCrop('Vegetables (General)')">Vegetables (General)</li>
+                <li onclick="selectCrop('Wheat')">Wheat</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 5. HARVEST PERFORMANCE -->
+          <div class="form-card">
+            <h2 class="card-title">
+              <svg class="icon-svg" viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+              Harvest Performance
+            </h2>
+            <p class="field-question">How was your last harvest?</p>
+            
+            <div class="rating-selector">
+              <input type="radio" name="harvestPerformance" id="harvest-vgood" value="Very Good" class="hidden-radio">
+              <label for="harvest-vgood" class="rating-btn">
+                <span class="rating-emoji">
+                  <svg class="icon-svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </span>
+                <span class="rating-label">Very Good</span>
+              </label>
+
+              <input type="radio" name="harvestPerformance" id="harvest-good" value="Good" checked class="hidden-radio">
+              <label for="harvest-good" class="rating-btn">
+                <span class="rating-emoji">
+                  <svg class="icon-svg" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                <span class="rating-label">Good</span>
+              </label>
+
+              <input type="radio" name="harvestPerformance" id="harvest-avg" value="Average" class="hidden-radio">
+              <label for="harvest-avg" class="rating-btn">
+                <span class="rating-emoji">
+                  <svg class="icon-svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                </span>
+                <span class="rating-label">Average</span>
+              </label>
+
+              <input type="radio" name="harvestPerformance" id="harvest-poor" value="Poor" class="hidden-radio">
+              <label for="harvest-poor" class="rating-btn">
+                <span class="rating-emoji">
+                  <svg class="icon-svg" viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                </span>
+                <span class="rating-label">Poor</span>
+              </label>
+
+              <input type="radio" name="harvestPerformance" id="harvest-vpoor" value="Very Poor" class="hidden-radio">
+              <label for="harvest-vpoor" class="rating-btn">
+                <span class="rating-emoji">
+                  <svg class="icon-svg" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="9" y1="9" x2="15" y2="15"/><line x1="15" y1="9" x2="9" y2="15"/></svg>
+                </span>
+                <span class="rating-label">Very Poor</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- 6. NUTRIENT REPLENISHMENT -->
+          <div class="form-card">
+            <h2 class="card-title">
+              <svg class="icon-svg" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.25-2.5 3-2.5 5.5h20c0-2.5-1-4.25-2.5-5.5L14 3h-4L4.5 16.5z"/><path d="M6.5 12.5h11"/></svg>
+              Nutrient Replenishment
+            </h2>
+            <p class="field-question">What was added back to the soil?</p>
+            
+            <div class="replenishment-grid">
+              <input type="radio" name="nutrientReplenishment" id="repl-organic" value="Organic Manure" checked class="hidden-radio">
+              <label for="repl-organic" class="repl-card">
+                <span class="repl-emoji">
+                  <svg class="icon-svg" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 3.5 1 8.8C19.2 16.5 16 19.8 11 20z"/><path d="M19 2L9.8 6.1"/></svg>
+                </span>
+                <span class="repl-title">Organic Manure</span>
+                <span class="repl-desc">FYM, Compost, Bio-waste</span>
+              </label>
+
+              <input type="radio" name="nutrientReplenishment" id="repl-chemical" value="Chemical Fertilizer" class="hidden-radio">
+              <label for="repl-chemical" class="repl-card">
+                <span class="repl-emoji">
+                  <svg class="icon-svg" viewBox="0 0 24 24"><path d="M6 3h12M12 3v14M6 21h12M6 21a6 6 0 0 1 6-6 6 6 0 0 1 6 6H6z"/></svg>
+                </span>
+                <span class="repl-title">Chemical Fertilizer</span>
+                <span class="repl-desc">Urea, DAP, NPK Complexes</span>
+              </label>
+
+              <input type="radio" name="nutrientReplenishment" id="repl-both" value="Both" class="hidden-radio">
+              <label for="repl-both" class="repl-card">
+                <span class="repl-emoji">
+                  <svg class="icon-svg" viewBox="0 0 24 24"><path d="M9 12h6M12 3v9M3 21h18c0-4-3-8-6-10H9c-3 2-6 6-6 10z"/></svg>
+                </span>
+                <span class="repl-title">Both</span>
+                <span class="repl-desc">Balanced soil organic & inorganic feeding</span>
+              </label>
+
+              <input type="radio" name="nutrientReplenishment" id="repl-nothing" value="Nothing Added" class="hidden-radio">
+              <label for="repl-nothing" class="repl-card">
+                <span class="repl-emoji">
+                  <svg class="icon-svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+                </span>
+                <span class="repl-title">Nothing Added</span>
+                <span class="repl-desc">No replenishment applied this season</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- 7. WATER AVAILABILITY -->
+          <div class="form-card">
+            <h2 class="card-title">
+              <svg class="icon-svg" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-4.3-7-13-7-13S5 10.7 5 15a7 7 0 0 0 7 7z"/></svg>
+              Water Availability
+            </h2>
+            <p class="field-question">How easily can you irrigate?</p>
+            
+            <div class="options-vertical">
+              <label class="option-row">
+                <input type="radio" name="waterAvailability" value="Can Irrigate Anytime" checked>
+                <span class="custom-radio"></span>
+                <span class="option-text" style="display: flex; align-items: center; gap: 8px;">
+                  <svg class="icon-svg" style="width: 16px; height: 16px; stroke: var(--color-success);" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-4.3-7-13-7-13S5 10.7 5 15a7 7 0 0 0 7 7z"/></svg>
+                  Can Irrigate Anytime (Borewell/Canal source)
+                </span>
+              </label>
+
+              <label class="option-row">
+                <input type="radio" name="waterAvailability" value="Limited Water">
+                <span class="custom-radio"></span>
+                <span class="option-text" style="display: flex; align-items: center; gap: 8px;">
+                  <svg class="icon-svg" style="width: 16px; height: 16px; stroke: var(--color-warning);" viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                  Limited Water (Rotational canal or sharing)
+                </span>
+              </label>
+
+              <label class="option-row">
+                <input type="radio" name="waterAvailability" value="Rainfed Only">
+                <span class="custom-radio"></span>
+                <span class="option-text" style="display: flex; align-items: center; gap: 8px;">
+                  <svg class="icon-svg" style="width: 16px; height: 16px; stroke: var(--color-primary);" viewBox="0 0 24 24"><path d="M20 17.58A5 5 0 0 0 18 8h-1.26A8 8 0 1 0 4 16.25M8 16v6M12 16v6M16 16v6"/></svg>
+                  Rainfed Only (Monsoon dependent)
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <!-- 8. CONTINUOUS CULTIVATION -->
+          <div class="form-card">
+            <h2 class="card-title">
+              <svg class="icon-svg" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Continuous Monoculture
+            </h2>
+            <p class="field-question">How many consecutive seasons has this land been cultivated under the same crop?</p>
+            
+            <div class="cultivation-options">
+              <input type="radio" name="cultivationDuration" id="dur-1" value="1 Season" class="hidden-radio">
+              <label for="dur-1" class="pill-option">1 Season</label>
+
+              <input type="radio" name="cultivationDuration" id="dur-2" value="2 Seasons" checked class="hidden-radio">
+              <label for="dur-2" class="pill-option">2 Seasons</label>
+
+              <input type="radio" name="cultivationDuration" id="dur-3" value="3 Seasons" class="hidden-radio">
+              <label for="dur-3" class="pill-option">3 Seasons</label>
+
+              <input type="radio" name="cultivationDuration" id="dur-4plus" value="4+ Seasons" class="hidden-radio">
+              <label for="dur-4plus" class="pill-option">4+ Seasons</label>
+            </div>
+          </div>
+
+          <!-- 9. SOIL HEALTH CARD UPLOAD / LAB VALUES -->
+          <div class="form-card">
+            <h2 class="card-title">
+              <svg class="icon-svg" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg>
+              Soil Health Card Upload (Optional)
+            </h2>
+            <p class="field-desc">Provide lab test data by uploading a Soil Health Card or entering values manually.</p>
+            
+            <!-- File Drop Zone -->
+            <div class="file-upload-zone" id="upload-zone">
+              <span class="upload-icon">
+                <svg class="icon-svg" style="width: 32px; height: 32px; stroke: var(--color-primary-light);" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg>
+              </span>
+              <p class="upload-text">Drag & drop files here, or <span class="browse-link">browse</span></p>
+              <p class="upload-subtext">Accepted formats: JPG, JPEG, PNG, PDF (Max 10MB)</p>
+              <input type="file" id="soil-card-input" accept=".jpg,.jpeg,.png,.pdf" onchange="handleFileUpload(event)" class="hidden">
+            </div>
+
+            <!-- Upload File Status Container -->
+            <div id="upload-status" class="upload-status hidden">
+              <div class="file-details">
+                <span class="file-name-icon">
+                  <svg class="icon-svg" style="width: 14px; height: 14px;" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                </span>
+                <span id="uploaded-file-name" class="file-name">filename.pdf</span>
+                <button type="button" class="btn-clear" onclick="clearUploadedFile()">✕</button>
+              </div>
+              <div id="upload-progress-bar" class="progress-bar-container">
+                <div class="progress-fill"></div>
+              </div>
+              <div id="extraction-status" class="extraction-status"></div>
+            </div>
+
+            <div class="or-separator">
+              <span>OR</span>
+            </div>
+
+            <!-- Manual Lab Toggle -->
+            <div class="manual-lab-toggle">
+              <button type="button" class="btn-secondary" id="btn-toggle-lab-form" onclick="toggleLabForm()" style="display: flex; align-items: center; justify-content: center; gap: 8px; margin: 0 auto;">
+                <svg class="icon-svg" style="width: 16px; height: 16px;" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.25-2.5 3-2.5 5.5h20c0-2.5-1-4.25-2.5-5.5L14 3h-4L4.5 16.5z"/></svg>
+                Enter Lab Test Values Manually
+              </button>
+            </div>
+
+            <!-- Lab Form Container -->
+            <div id="manual-lab-form" class="manual-lab-form hidden">
+              <p class="lab-form-title">Enter your exact Soil Health Card parameters below:</p>
+              
+              <div class="lab-input-grid">
+                <div class="lab-field">
+                  <label for="lab-ph" class="lab-label">Soil pH (Acidity/Alkalinity)</label>
+                  <div class="lab-input-wrapper">
+                    <input type="number" id="lab-ph" name="labPh" step="0.1" min="0" max="14" placeholder="e.g. 6.8" oninput="validateLabValue(this)">
+                    <span class="lab-unit">pH</span>
+                  </div>
+                </div>
+
+                <div class="lab-field">
+                  <label for="lab-oc" class="lab-label">Organic Carbon (OC)</label>
+                  <div class="lab-input-wrapper">
+                    <input type="number" id="lab-oc" name="labOc" step="0.01" min="0" max="10" placeholder="e.g. 0.55" oninput="validateLabValue(this)">
+                    <span class="lab-unit">%</span>
+                  </div>
+                </div>
+
+                <div class="lab-field">
+                  <label for="lab-n" class="lab-label">Nitrogen (N)</label>
+                  <div class="lab-input-wrapper">
+                    <input type="number" id="lab-n" name="labN" step="1" min="0" placeholder="e.g. 280" oninput="validateLabValue(this)">
+                    <span class="lab-unit">kg/ha</span>
+                  </div>
+                </div>
+
+                <div class="lab-field">
+                  <label for="lab-p" class="lab-label">Phosphorus (P)</label>
+                  <div class="lab-input-wrapper">
+                    <input type="number" id="lab-p" name="labP" step="1" min="0" placeholder="e.g. 22" oninput="validateLabValue(this)">
+                    <span class="lab-unit">kg/ha</span>
+                  </div>
+                </div>
+
+                <div class="lab-field">
+                  <label for="lab-k" class="lab-label">Potassium (K)</label>
+                  <div class="lab-input-wrapper">
+                    <input type="number" id="lab-k" name="labK" step="1" min="0" placeholder="e.g. 240" oninput="validateLabValue(this)">
+                    <span class="lab-unit">kg/ha</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SUBMIT ACTION -->
+          <div class="submit-action-wrapper">
+            <button type="submit" id="btn-submit" class="btn-primary">
+              <span class="btn-text">Analyze Soil</span>
+              <span class="spinner hidden" id="submit-spinner"></span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- ==================== SCREEN 2: OUTPUT PAGE ==================== -->
+      <section id="output-screen" class="screen">
+        <div class="report-nav-bar no-print">
+          <button type="button" class="btn-back" onclick="goBackToInputs()" style="display: flex; align-items: center; gap: 4px;">
+            <svg class="icon-svg" style="width: 14px; height: 14px;" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            Edit Inputs
+          </button>
+          <button type="button" class="btn-secondary" onclick="window.print()" style="display: flex; align-items: center; gap: 6px;">
+            <svg class="icon-svg" style="width: 16px; height: 16px;" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            Download Report (PDF)
+          </button>
+        </div>
+
+        <div class="report-header">
+          <h1>Soil Health Assessment</h1>
+          <p id="report-date-loc" style="display: flex; align-items: center; justify-content: center; gap: 6px;">Belagavi, Karnataka | Generated on June 5, 2026</p>
+          
+          <!-- Live Weather Pill Container -->
+          <div class="weather-pill no-print" id="weather-badge-container">
+            <span class="weather-icon">
+              <svg class="icon-svg" viewBox="0 0 24 24"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+            </span> 
+            <span id="weather-text">Weather data: Loading...</span>
+          </div>
+        </div>
+
+        <!-- Section 1: Hero Condition Card -->
+        <div class="hero-condition-card" id="hero-card">
+          <span class="hero-sub">Estimated Soil Condition</span>
+          <span class="hero-val" id="soil-condition-val">GOOD</span>
+        </div>
+
+        <!-- Section 2: Assessment Confidence -->
+        <div class="report-grid-half">
+          <div class="output-card">
+            <h2 class="card-title">Data Reliability & Inputs Used</h2>
+            <div class="confidence-container">
+              <div class="confidence-gauge">
+                <svg viewBox="0 0 36 36" class="circular-chart">
+                  <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                  <path id="confidence-circle" class="circle" stroke-dasharray="84, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                  <text x="18" y="20.35" class="percentage" id="confidence-text">84%</text>
+                </svg>
+              </div>
+              <div id="reliability-badge" class="finding-badge reliability-high">Reliability: High</div>
+              <div class="confidence-lists">
+                <div class="list-section">
+                  <h3 class="list-title text-success">Analysis Based On</h3>
+                  <ul class="clean-list" id="confidence-based-on">
+                    <li>Soil Type</li>
+                    <li>Previous Crop</li>
+                    <li>Harvest Performance</li>
+                    <li>Fertilizer History</li>
+                  </ul>
+                </div>
+                <div class="list-section">
+                  <h3 class="list-title text-danger">Not Available (Fallback Applied)</h3>
+                  <ul class="clean-list" id="confidence-missing">
+                    <li>Lab Test Values</li>
+                    <li>pH Data</li>
+                    <li>NPK Data</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 3: Estimated Findings -->
+          <div class="output-card">
+            <h2 class="card-title">
+              <svg class="icon-svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+              Estimated Findings
+            </h2>
+            <div class="findings-list">
+              <div class="finding-item" id="finding-depletion">
+                <div class="finding-head">
+                  <span class="finding-icon">
+                    <svg class="icon-svg" style="stroke: var(--color-danger);" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                  </span>
+                  <span class="finding-label">Estimated Nutrient Depletion Risk</span>
+                </div>
+                <div class="finding-badge-container">
+                  <span class="finding-badge badge-high" id="badge-depletion">High</span>
+                </div>
+              </div>
+
+              <div class="finding-item" id="finding-stress">
+                <div class="finding-head">
+                  <span class="finding-icon">
+                    <svg class="icon-svg" style="stroke: var(--color-warning);" viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                  </span>
+                  <span class="finding-label">Moisture Stress Risk</span>
+                </div>
+                <div class="finding-badge-container">
+                  <span class="finding-badge badge-medium" id="badge-stress">Medium</span>
+                </div>
+              </div>
+
+              <div class="finding-item" id="finding-waterlog">
+                <div class="finding-head">
+                  <span class="finding-icon">
+                    <svg class="icon-svg" style="stroke: var(--color-success);" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                  </span>
+                  <span class="finding-label">Waterlogging Risk</span>
+                </div>
+                <div class="finding-badge-container">
+                  <span class="finding-badge badge-low" id="badge-waterlog">Low</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 4: Why We Reached This Conclusion (Structured) -->
+        <div class="output-card">
+          <h2 class="card-title">
+            <svg class="icon-svg" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            Why We Reached This Conclusion
+          </h2>
+          <div class="structured-reasoning-grid" id="structured-reasoning-container">
+            <!-- Dynamic explanation cards loaded here -->
+          </div>
+        </div>
+
+        <div class="report-grid-half">
+          <!-- Section 5: Soil Strengths -->
+          <div class="output-card">
+            <h2 class="card-title">
+              <svg class="icon-svg" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Soil Strengths
+            </h2>
+            <ul class="bullet-list" id="strengths-list">
+              <li>Suitable for Kharif crops</li>
+              <li>Moderate moisture retention</li>
+              <li>Good recovery potential</li>
+            </ul>
+          </div>
+
+          <!-- Section 6: Recommended Actions -->
+          <div class="output-card">
+            <h2 class="card-title">
+              <svg class="icon-svg" viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              Recommended Actions
+            </h2>
+            <div class="recommendations-container" id="recommendations-list">
+              <!-- Dynamically mapped actions -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 7: Suitable Crops -->
+        <div class="output-card">
+          <h2 class="card-title">
+            <svg class="icon-svg" viewBox="0 0 24 24"><path d="M12 22V12"></path><path d="M12 12C12 7.58172 8.41828 4 4 4C4 8.41828 7.58172 12 12 12Z"></path><path d="M12 12C12 7.58172 15.5817 4 20 4C20 8.41828 16.4183 12 12 12Z"></path></svg>
+            Suitable Crops (Top Recommendations)
+          </h2>
+          <div class="crops-grid" id="suitable-crops-grid">
+            <!-- Top 4 Crops rendered dynamically -->
+          </div>
+        </div>
+
+        <!-- Section 8: Improve Accuracy Section -->
+        <div class="output-card improve-accuracy-block no-print" id="improve-accuracy-cta">
+          <div class="cta-content">
+            <h3 style="display: flex; align-items: center; gap: 8px; justify-content: center;">
+              <svg class="icon-svg" style="width: 20px; height: 20px; stroke: var(--color-primary);" viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+              Want to improve this assessment's accuracy?
+            </h3>
+            <p>Upload your lab test reports or enter standard NPK / pH values to achieve 100% confidence and calculate nutrient balances dynamically.</p>
+            <button type="button" class="btn-primary" onclick="scrollAndFocusAccuracy()">
+              Add Lab Details Now
+            </button>
+          </div>
+        </div>
+
+        <!-- Retest Actions -->
+        <div class="report-actions-footer no-print">
+          <button type="button" class="btn-primary" onclick="goBackToInputs()">
+            Analyze Another Field
+          </button>
+        </div>
+      </section>
+
+      <!-- ==================== SCREEN 3: HISTORY LOG PAGE ==================== -->
+      <section id="history-screen" class="screen">
+        <div class="section-header">
+          <h1>Assessment History Log</h1>
+          <p class="subtitle">View and reload previously generated soil health assessment reports.</p>
+        </div>
+
+        <div class="output-card">
+          <div class="history-controls" style="display: flex; gap: 12px; align-items: center; width: 100%;">
+            <div style="position: relative; flex: 1;">
+              <svg class="icon-svg" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--color-text-muted); pointer-events: none; width: 16px; height: 16px;" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+              <input type="text" id="history-search" class="form-control" placeholder="Search past reports by location or condition..." onkeyup="filterHistoryLog()" style="padding-left: 36px; width: 100%;">
+            </div>
+            <button type="button" class="btn-secondary" onclick="clearAllHistoryData()">Clear History</button>
+          </div>
+
+          <div id="history-cards-container" class="history-cards-container">
+            <div class="empty-state text-center" style="padding: 40px; color: var(--color-text-muted); font-weight: 500;">
+              No saved assessment records found. Generate a new analysis to log records!
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="app-footer text-center">
+      <p>&copy; 2026 AgriPulse-360. All rights reserved. Decision Support Tool only.</p>
+    </footer>
+
+    <!-- BOTTOM NAVIGATION BAR -->
+    <nav class="bottom-nav no-print">
+      <button type="button" class="nav-tab active" id="tab-analyze" onclick="switchTab('analyze')">
+        <span class="nav-icon">
+          <svg class="icon-svg" viewBox="0 0 24 24"><path d="M12 22V12"></path><path d="M12 12C12 7.58172 8.41828 4 4 4C4 8.41828 7.58172 12 12 12Z"></path><path d="M12 12C12 7.58172 15.5817 4 20 4C20 8.41828 16.4183 12 12 12Z"></path></svg>
+        </span>
+        <span class="nav-label">New Analysis</span>
+      </button>
+      <button type="button" class="nav-tab" id="tab-history" onclick="switchTab('history')">
+        <span class="nav-icon">
+          <svg class="icon-svg" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        </span>
+        <span class="nav-label">History Log</span>
+      </button>
+    </nav>
+  </div>
+</body>
+</html>

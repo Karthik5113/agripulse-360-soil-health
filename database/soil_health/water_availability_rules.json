@@ -1,0 +1,14 @@
+{
+  "Can Irrigate Anytime": {
+    "stress_impact": 0,
+    "description": "Continuous irrigation capability ensures low moisture stress risk."
+  },
+  "Limited Water": {
+    "stress_impact": 2,
+    "description": "Restricted irrigation frequency increases vulnerability to moisture stress during dry spells."
+  },
+  "Rainfed Only": {
+    "stress_impact": 4,
+    "description": "Complete reliance on seasonal rainfall exposes the field to high moisture stress risk."
+  }
+}

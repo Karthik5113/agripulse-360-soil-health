@@ -1,0 +1,22 @@
+{
+  "Organic Manure": {
+    "depletion_impact": 1,
+    "organic_matter_benefit": "High",
+    "description": "Organic Manure replenishes long-term organic carbon and improves soil structure."
+  },
+  "Chemical Fertilizer": {
+    "depletion_impact": 2,
+    "organic_matter_benefit": "None",
+    "description": "Chemical fertilizers supply immediate NPK but do not build soil structure or organic matter."
+  },
+  "Both": {
+    "depletion_impact": 0,
+    "organic_matter_benefit": "High",
+    "description": "Combining organic manure and chemical fertilizers provides both immediate nutrients and long-term soil health."
+  },
+  "Nothing Added": {
+    "depletion_impact": 4,
+    "organic_matter_benefit": "None",
+    "description": "No nutrients were returned to the soil, leading to severe depletion."
+  }
+}

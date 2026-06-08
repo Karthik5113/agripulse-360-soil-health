@@ -1,0 +1,6 @@
+node_modules/
+uploads/*
+!uploads/.gitkeep
+.system_generated/
+*.log
+ocr_debug.txt

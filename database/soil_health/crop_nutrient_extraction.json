@@ -1,0 +1,183 @@
+{
+  "Banana": {
+    "extraction_level": "High",
+    "primary_depleted": ["Nitrogen", "Potassium", "Phosphorus"],
+    "score_impact": 3
+  },
+  "Barley": {
+    "extraction_level": "Medium-High",
+    "primary_depleted": ["Nitrogen", "Phosphorus", "Potassium"],
+    "score_impact": 2
+  },
+  "Blackgram (Urad)": {
+    "extraction_level": "Low",
+    "primary_depleted": [],
+    "is_nitrogen_fixing": true,
+    "score_impact": -1
+  },
+  "Castor": {
+    "extraction_level": "Medium",
+    "primary_depleted": ["Nitrogen", "Phosphorus", "Potassium"],
+    "score_impact": 2
+  },
+  "Chickpea (Gram)": {
+    "extraction_level": "Low",
+    "primary_depleted": [],
+    "is_nitrogen_fixing": true,
+    "score_impact": -1
+  },
+  "Chili (Chilli)": {
+    "extraction_level": "Medium",
+    "primary_depleted": ["Nitrogen", "Potassium", "Calcium"],
+    "score_impact": 2
+  },
+  "Coconut": {
+    "extraction_level": "Medium",
+    "primary_depleted": ["Nitrogen", "Potassium", "Chlorine"],
+    "score_impact": 2
+  },
+  "Coffee": {
+    "extraction_level": "Medium-High",
+    "primary_depleted": ["Nitrogen", "Potassium", "Magnesium"],
+    "score_impact": 2
+  },
+  "Cotton": {
+    "extraction_level": "High",
+    "primary_depleted": ["Nitrogen", "Phosphorus", "Zinc"],
+    "score_impact": 3
+  },
+  "Garlic": {
+    "extraction_level": "Medium",
+    "primary_depleted": ["Nitrogen", "Potassium", "Sulfur"],
+    "score_impact": 1
+  },
+  "Ginger": {
+    "extraction_level": "High",
+    "primary_depleted": ["Nitrogen", "Phosphorus", "Potassium"],
+    "score_impact": 3
+  },
+  "Groundnut": {
+    "extraction_level": "Medium",
+    "primary_depleted": ["Phosphorus", "Calcium", "Magnesium"],
+    "score_impact": 2
+  },
+  "Jute": {
+    "extraction_level": "High",
+    "primary_depleted": ["Nitrogen", "Potassium", "Calcium"],
+    "score_impact": 3
+  },
+  "Maize": {
+    "extraction_level": "High",
+    "primary_depleted": ["Nitrogen", "Phosphorus", "Zinc"],
+    "score_impact": 3
+  },
+  "Mango": {
+    "extraction_level": "Medium",
+    "primary_depleted": ["Nitrogen", "Potassium", "Iron"],
+    "score_impact": 2
+  },
+  "Mungbean (Green Gram)": {
+    "extraction_level": "Low",
+    "primary_depleted": [],
+    "is_nitrogen_fixing": true,
+    "score_impact": -1
+  },
+  "Mustard": {
+    "extraction_level": "Medium-High",
+    "primary_depleted": ["Nitrogen", "Sulfur", "Boron"],
+    "score_impact": 2
+  },
+  "Onion": {
+    "extraction_level": "Medium",
+    "primary_depleted": ["Nitrogen", "Potassium", "Sulfur"],
+    "score_impact": 1
+  },
+  "Pearl Millet (Bajra)": {
+    "extraction_level": "Medium",
+    "primary_depleted": ["Nitrogen", "Potassium", "Zinc"],
+    "score_impact": 2
+  },
+  "Pigeonpea (Tur)": {
+    "extraction_level": "Low",
+    "primary_depleted": [],
+    "is_nitrogen_fixing": true,
+    "score_impact": -1
+  },
+  "Potato": {
+    "extraction_level": "High",
+    "primary_depleted": ["Nitrogen", "Phosphorus", "Potassium"],
+    "score_impact": 3
+  },
+  "Pulses (General)": {
+    "extraction_level": "Low",
+    "primary_depleted": [],
+    "is_nitrogen_fixing": true,
+    "score_impact": -1
+  },
+  "Ragi (Finger Millet)": {
+    "extraction_level": "Low-Medium",
+    "primary_depleted": ["Nitrogen", "Calcium"],
+    "score_impact": 1
+  },
+  "Rice": {
+    "extraction_level": "High",
+    "primary_depleted": ["Nitrogen", "Phosphorus", "Potassium"],
+    "score_impact": 3
+  },
+  "Sesame (Til)": {
+    "extraction_level": "Low-Medium",
+    "primary_depleted": ["Nitrogen", "Phosphorus", "Sulfur"],
+    "score_impact": 1
+  },
+  "Sorghum (Jowar)": {
+    "extraction_level": "Medium",
+    "primary_depleted": ["Nitrogen", "Potassium"],
+    "score_impact": 2
+  },
+  "Soybean": {
+    "extraction_level": "Low",
+    "primary_depleted": ["Phosphorus", "Sulfur"],
+    "is_nitrogen_fixing": true,
+    "score_impact": -1
+  },
+  "Sugarcane": {
+    "extraction_level": "High",
+    "primary_depleted": ["Nitrogen", "Potassium", "Sulfur"],
+    "score_impact": 3
+  },
+  "Sunflower": {
+    "extraction_level": "High",
+    "primary_depleted": ["Nitrogen", "Potassium", "Boron"],
+    "score_impact": 3
+  },
+  "Tea": {
+    "extraction_level": "High",
+    "primary_depleted": ["Nitrogen", "Potassium", "Zinc"],
+    "score_impact": 3
+  },
+  "Tobacco": {
+    "extraction_level": "High",
+    "primary_depleted": ["Nitrogen", "Potassium", "Calcium"],
+    "score_impact": 3
+  },
+  "Tomato": {
+    "extraction_level": "High",
+    "primary_depleted": ["Nitrogen", "Potassium", "Calcium"],
+    "score_impact": 3
+  },
+  "Turmeric": {
+    "extraction_level": "High",
+    "primary_depleted": ["Nitrogen", "Phosphorus", "Potassium"],
+    "score_impact": 3
+  },
+  "Vegetables (General)": {
+    "extraction_level": "Medium",
+    "primary_depleted": ["Nitrogen", "Potassium", "Boron"],
+    "score_impact": 2
+  },
+  "Wheat": {
+    "extraction_level": "Medium-High",
+    "primary_depleted": ["Nitrogen", "Phosphorus", "Zinc"],
+    "score_impact": 2
+  }
+}

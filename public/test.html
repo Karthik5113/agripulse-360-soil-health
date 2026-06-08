@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soil Health Engine Tests</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: #f7f9fa;
+      color: #333;
+    }
+    h1 {
+      color: #6D4C41;
+      border-bottom: 2px solid #D7CCC8;
+      padding-bottom: 10px;
+    }
+    .test-case {
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 15px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    .status {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-weight: bold;
+      font-size: 12px;
+      text-transform: uppercase;
+    }
+    .pass {
+      background-color: #e8f5e9;
+      color: #2e7d32;
+    }
+    .fail {
+      background-color: #ffebee;
+      color: #c62828;
+    }
+    .details {
+      margin-top: 10px;
+      font-family: monospace;
+      white-space: pre-wrap;
+      background-color: #f5f5f5;
+      padding: 10px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+    #summary {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    .summary-pass {
+      background-color: #e8f5e9;
+      color: #2e7d32;
+      border: 1px solid #c8e6c9;
+    }
+    .summary-fail {
+      background-color: #ffebee;
+      color: #c62828;
+      border: 1px solid #ffcdd2;
+    }
+  </style>
+  <script src="js/app.js"></script>
+</head>
+<body>
+  <h1>AgriPulse-360 Soil Health Engine: Test Suite</h1>
+  <div id="summary">Running tests...</div>
+  <div id="test-results"></div>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      runTests();
+    });
+
+    function runTests() {
+      const resultsContainer = document.getElementById('test-results');
+      resultsContainer.innerHTML = '';
+      
+      let passCount = 0;
+      let failCount = 0;
+
+      const testCases = [
+        {
+          name: "Test Case 1: High Nutrient Depletion Risk",
+          input: {
+            location: "Belagavi",
+            soilType: "Black Soil",
+            drainage: "Some puddles remain",
+            previousCrop: "Rice",
+            harvestPerformance: "Poor",
+            nutrientReplenishment: "Nothing Added",
+            waterAvailability: "Limited Water",
+            cultivationDuration: "10+ Years",
+            labValues: null
+          },
+          assert: (res) => {
+            const expectedCondition = res.weather && res.weather.rain > 2.0 ? "Poor" : "Needs Improvement";
+            return res.findings.nutrient_depletion_risk === "High" && 
+                   res.soil_condition === expectedCondition &&
+                   res.confidence === 80;
+          }
+        },
+        {
+          name: "Test Case 2: Low Depletion Risk",
+          input: {
+            location: "Belagavi",
+            soilType: "Black Soil",
+            drainage: "Some puddles remain",
+            previousCrop: "Pulses",
+            harvestPerformance: "Very Good",
+            nutrientReplenishment: "Both",
+            waterAvailability: "Can Irrigate Anytime",
+            cultivationDuration: "1–2 Years",
+            labValues: null
+          },
+          assert: (res) => {
+            return res.findings.nutrient_depletion_risk === "Low";
+          }
+        },
+        {
+          name: "Test Case 3: High Moisture Stress Risk",
+          input: {
+            location: "Vijayapura",
+            soilType: "Sandy Soil",
+            drainage: "Water disappears completely",
+            previousCrop: "Pulses",
+            harvestPerformance: "Average",
+            nutrientReplenishment: "Organic Manure",
+            waterAvailability: "Rainfed Only",
+            cultivationDuration: "3–5 Years",
+            labValues: null
+          },
+          assert: (res) => {
+            return res.findings.moisture_stress_risk === "High";
+          }
+        },
+        {
+          name: "Test Case 4: High Waterlogging Risk",
+          input: {
+            location: "Dharwad",
+            soilType: "Black Soil",
+            drainage: "Water remains for 2+ days",
+            previousCrop: "Maize",
+            harvestPerformance: "Good",
+            nutrientReplenishment: "Both",
+            waterAvailability: "Can Irrigate Anytime",
+            cultivationDuration: "3–5 Years",
+            labValues: null
+          },
+          assert: (res) => {
+            return res.findings.waterlogging_risk === "High";
+          }
+        },
+        {
+          name: "Test Case 5: Crop Rotation Rule (Rice crop rotation penalty)",
+          input: {
+            location: "Belagavi",
+            soilType: "Black Soil",
+            drainage: "Some puddles remain",
+            previousCrop: "Rice",
+            harvestPerformance: "Good",
+            nutrientReplenishment: "Both",
+            waterAvailability: "Can Irrigate Anytime",
+            cultivationDuration: "3–5 Years",
+            labValues: null
+          },
+          assert: (res) => {
+            const riceSuit = res.suitable_crops.find(c => c.crop === "Rice");
+            return !riceSuit || riceSuit.suitability === 56;
+          }
+        },
+        {
+          name: "Test Case 6: Laboratory Overrides & 100% Confidence",
+          input: {
+            location: "Belagavi",
+            soilType: "Black Soil",
+            drainage: "Some puddles remain",
+            previousCrop: "Rice",
+            harvestPerformance: "Poor",
+            nutrientReplenishment: "Nothing Added",
+            waterAvailability: "Limited Water",
+            cultivationDuration: "10+ Years",
+            labValues: { pH: "5.5", OC: "0.35", N: "240", P: "15", K: "180" }
+          },
+          assert: (res) => {
+            return res.confidence === 100 && 
+                   res.findings.nutrient_depletion_risk === "High" &&
+                   res.basedOn.includes("Lab Test Values") &&
+                   !res.missing.includes("Lab Test Values");
+          }
+        },
+        {
+          name: "Test Case 7: Confidence penalties for 'Not Sure' inputs",
+          input: {
+            location: "Belagavi",
+            soilType: "Not Sure",
+            drainage: "Not Sure",
+            previousCrop: "Not Sure",
+            harvestPerformance: "Average",
+            nutrientReplenishment: "Organic Manure",
+            waterAvailability: "Can Irrigate Anytime",
+            cultivationDuration: "3–5 Years",
+            labValues: null
+          },
+          assert: (res) => {
+            return res.confidence === 25 &&
+                   res.missing.includes("Specific Soil Type (Fallback Applied)") &&
+                   res.missing.includes("Drainage Infiltration Behaviour") &&
+                   res.missing.includes("Previous Crop Rotation Record");
+          }
+        },
+        {
+          name: "Test Case 8: Structured Reasoning Explainability Matrix validation",
+          input: {
+            location: "Belagavi",
+            soilType: "Black Cotton Soil",
+            drainage: "Some puddles remain",
+            previousCrop: "Rice",
+            harvestPerformance: "Good",
+            nutrientReplenishment: "Both",
+            waterAvailability: "Can Irrigate Anytime",
+            cultivationDuration: "3–5 Years",
+            labValues: null
+          },
+          assert: (res) => {
+            return Array.isArray(res.structured_reasoning) &&
+                   res.structured_reasoning.length === 3 &&
+                   res.structured_reasoning[0].finding === "Nutrient Depletion Risk" &&
+                   res.structured_reasoning[1].finding === "Moisture Stress Risk" &&
+                   res.structured_reasoning[2].finding === "Waterlogging Risk" &&
+                   Array.isArray(res.structured_reasoning[0].factors) &&
+                   typeof res.structured_reasoning[0].level === "string";
+          }
+        }
+      ];
+
+      testCases.forEach((tc, idx) => {
+        const div = document.createElement('div');
+        div.className = 'test-case';
+        
+        let result = null;
+        let isPass = false;
+        let errorMsg = '';
+
+        try {
+          result = runClientSideAnalysisEngine(tc.input);
+          isPass = tc.assert(result);
+        } catch (err) {
+          isPass = false;
+          errorMsg = err.message + '\n' + err.stack;
+        }
+
+        if (isPass) {
+          passCount++;
+          div.innerHTML = `
+            <div>
+              <span class="status pass">PASS</span>
+              <strong>${tc.name}</strong>
+            </div>
+            <div class="details">Result JSON:\n${JSON.stringify(result, null, 2)}</div>
+          `;
+        } else {
+          failCount++;
+          div.innerHTML = `
+            <div>
+              <span class="status fail">FAIL</span>
+              <strong>${tc.name}</strong>
+            </div>
+            <div class="details">
+              ${errorMsg ? 'ERROR: ' + errorMsg : 'ASSERTION FAILED.\nResult JSON:\n' + JSON.stringify(result, null, 2)}
+            </div>
+          `;
+        }
+        resultsContainer.appendChild(div);
+      });
+
+      const summary = document.getElementById('summary');
+      if (failCount === 0) {
+        summary.className = 'summary-pass';
+        summary.innerText = `All ${passCount} tests passed successfully!`;
+      } else {
+        summary.className = 'summary-fail';
+        summary.innerText = `${failCount} out of ${passCount + failCount} tests failed.`;
+      }
+    }
+  </script>
+</body>
+</html>

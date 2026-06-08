@@ -1,0 +1,1161 @@
+[
+  {
+    "id": "report_1780646867030",
+    "timestamp": "2026-06-05T08:07:47.030Z",
+    "location": "Nagadenahalli, Bengaluru North, Karnataka",
+    "soilType": "Red Loam",
+    "soil_condition": "Poor",
+    "confidence": 80,
+    "report": {
+      "soil_condition": "Poor",
+      "confidence": 80,
+      "findings": {
+        "nutrient_depletion_risk": "High",
+        "moisture_stress_risk": "Medium",
+        "waterlogging_risk": "High"
+      },
+      "reasoning": [
+        "Previous crop Rice has a high nutrient extraction profile (+3 points).",
+        "Last harvest was Very Poor (+3 points). Very poor harvest yields strongly signal highly depleted or fatigued soil conditions.",
+        "Soil replenishment history: Organic Manure was applied (+1 points). Organic Manure replenishes long-term organic carbon and improves soil structure.",
+        "Land cultivated continuously for 10+ Years (+3 points). Continuous cultivation for over a decade results in intense soil fatigue and depletion risk.",
+        "Soil type is Red Loam (inherent water retention is Medium).",
+        "Standing water remains for 2+ days, suggesting saturated pools (0 points).",
+        "Irrigation capacity: Rainfed Only (+4 points). Complete reliance on seasonal rainfall exposes the field to high moisture stress risk.",
+        "Soil type is loam-dominant Red Loam (+1 point).",
+        "Field shows standing pools for 2+ days next morning, showing drainage congestion (+5 points).",
+        "Low/No current rainfall (0mm) mitigates saturation hazards."
+      ],
+      "structured_reasoning": [
+        {
+          "finding": "Nutrient Depletion Risk",
+          "level": "High",
+          "factors": [
+            "Previous crop Rice has a high nutrient extraction profile (+3 points).",
+            "Last harvest was Very Poor (+3 points). Very poor harvest yields strongly signal highly depleted or fatigued soil conditions.",
+            "Soil replenishment history: Organic Manure was applied (+1 points). Organic Manure replenishes long-term organic carbon and improves soil structure.",
+            "Land cultivated continuously for 10+ Years (+3 points). Continuous cultivation for over a decade results in intense soil fatigue and depletion risk."
+          ]
+        },
+        {
+          "finding": "Moisture Stress Risk",
+          "level": "Medium",
+          "factors": [
+            "Soil type is Red Loam (inherent water retention is Medium).",
+            "Standing water remains for 2+ days, suggesting saturated pools (0 points).",
+            "Irrigation capacity: Rainfed Only (+4 points). Complete reliance on seasonal rainfall exposes the field to high moisture stress risk."
+          ]
+        },
+        {
+          "finding": "Waterlogging Risk",
+          "level": "High",
+          "factors": [
+            "Soil type is loam-dominant Red Loam (+1 point).",
+            "Field shows standing pools for 2+ days next morning, showing drainage congestion (+5 points).",
+            "Low/No current rainfall (0mm) mitigates saturation hazards."
+          ]
+        }
+      ],
+      "strengths": [
+        "Excellent soil crumb structure providing robust root anchoring",
+        "Balanced water-air pore ratios reducing risk of root suffocation",
+        "Excellent standing water capacity suitable for wetland rice crops.",
+        "Highly stable mild climate profile perfect for horticulture"
+      ],
+      "recommendations": [
+        "Priority 1: Apply Organic Manure - Add 5-10 tons of well-decomposed farmyard manure or compost per acre to replenish soil organic carbon.",
+        "Priority 2: Grow Pulse Crop - Incorporate nitrogen-fixing leguminous pulse crops (like Chickpea or Pigeonpea) in the next cultivation cycle.",
+        "Priority 3: Improve Soil Organic Matter - Practice green manuring (sowing Sunnhemp or Dhaincha and ploughing it back) to enrich soil nutrients naturally.",
+        "Priority 4: Adopt Conservation Tillage - Reduce tillage passes to maintain soil cover and preserve soil structure and moisture.",
+        "Priority 5: Apply Compost to Improve Retention - Incorporate compost to increase the soil's water holding capacity.",
+        "Priority 6: Create Raised Planting Beds - Cultivate crops on ridges or raised beds to keep root systems elevated above saturated soil.",
+        "Priority 7: Improve Drainage Channels - Excavate peripheral drainage ditches to steer excess water away from the cultivated field."
+      ],
+      "suitable_crops": [
+        {
+          "crop": "Ragi",
+          "suitability": 47,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Sorghum",
+          "suitability": 36,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Pulses",
+          "suitability": 32,
+          "reason": "Highly resilient crop suited to rainfed irrigation constraints."
+        },
+        {
+          "crop": "Soybean",
+          "suitability": 27,
+          "reason": "Matches soil characteristics and water profiles."
+        }
+      ],
+      "basedOn": [
+        "Location Coordinates",
+        "Weather Parameters",
+        "Soil Type: Red Loam",
+        "Drainage Behaviour",
+        "Previous Crop: Rice"
+      ],
+      "missing": [
+        "Lab Test Values",
+        "pH Data",
+        "NPK Data"
+      ],
+      "weather": {
+        "temperature": 26.7,
+        "humidity": 66,
+        "rain": 0,
+        "source": "Live Open-Meteo API"
+      }
+    },
+    "inputs": {
+      "location": "Nagadenahalli, Bengaluru North, Karnataka",
+      "district": "Bengaluru North",
+      "state": "Karnataka",
+      "soilType": "Red Loam",
+      "drainage": "Water remains for 2+ days",
+      "previousCrop": "Rice",
+      "harvestPerformance": "Very Poor",
+      "nutrientReplenishment": "Organic Manure",
+      "waterAvailability": "Rainfed Only",
+      "cultivationDuration": "10+ Years",
+      "labValues": null,
+      "latitude": 13.287087609949124,
+      "longitude": 77.59510159242511
+    }
+  },
+  {
+    "id": "report_1780646774546",
+    "timestamp": "2026-06-05T08:06:14.546Z",
+    "location": "Karatagi, Koppal, Karnataka",
+    "soilType": "Sandy Loam",
+    "soil_condition": "Poor",
+    "confidence": 80,
+    "report": {
+      "soil_condition": "Poor",
+      "confidence": 80,
+      "findings": {
+        "nutrient_depletion_risk": "High",
+        "moisture_stress_risk": "High",
+        "waterlogging_risk": "Medium"
+      },
+      "reasoning": [
+        "Previous crop Rice has a high nutrient extraction profile (+3 points).",
+        "Last harvest was Very Poor (+3 points). Very poor harvest yields strongly signal highly depleted or fatigued soil conditions.",
+        "Soil replenishment history: Organic Manure was applied (+1 points). Organic Manure replenishes long-term organic carbon and improves soil structure.",
+        "Land cultivated continuously for 10+ Years (+3 points). Continuous cultivation for over a decade results in intense soil fatigue and depletion risk.",
+        "Soil type is Sandy Loam (inherent water retention is Medium-Low).",
+        "Standing water remains for 2+ days, suggesting saturated pools (0 points).",
+        "Irrigation capacity: Rainfed Only (+4 points). Complete reliance on seasonal rainfall exposes the field to high moisture stress risk.",
+        "High ambient temperature resolved (34.9°C) increases evaporation stress (+1.5 points).",
+        "Soil is sandy-dominant Sandy Loam, facilitating rapid filtration (0 points).",
+        "Field shows standing pools for 2+ days next morning, showing drainage congestion (+5 points).",
+        "Low/No current rainfall (0mm) mitigates saturation hazards."
+      ],
+      "structured_reasoning": [
+        {
+          "finding": "Nutrient Depletion Risk",
+          "level": "High",
+          "factors": [
+            "Previous crop Rice has a high nutrient extraction profile (+3 points).",
+            "Last harvest was Very Poor (+3 points). Very poor harvest yields strongly signal highly depleted or fatigued soil conditions.",
+            "Soil replenishment history: Organic Manure was applied (+1 points). Organic Manure replenishes long-term organic carbon and improves soil structure.",
+            "Land cultivated continuously for 10+ Years (+3 points). Continuous cultivation for over a decade results in intense soil fatigue and depletion risk."
+          ]
+        },
+        {
+          "finding": "Moisture Stress Risk",
+          "level": "High",
+          "factors": [
+            "Soil type is Sandy Loam (inherent water retention is Medium-Low).",
+            "Standing water remains for 2+ days, suggesting saturated pools (0 points).",
+            "Irrigation capacity: Rainfed Only (+4 points). Complete reliance on seasonal rainfall exposes the field to high moisture stress risk.",
+            "High ambient temperature resolved (34.9°C) increases evaporation stress (+1.5 points)."
+          ]
+        },
+        {
+          "finding": "Waterlogging Risk",
+          "level": "Medium",
+          "factors": [
+            "Soil is sandy-dominant Sandy Loam, facilitating rapid filtration (0 points).",
+            "Field shows standing pools for 2+ days next morning, showing drainage congestion (+5 points).",
+            "Low/No current rainfall (0mm) mitigates saturation hazards."
+          ]
+        }
+      ],
+      "strengths": [
+        "Very easy to till, reducing tractor fuel consumption",
+        "Favourable for root vegetables and tuber pegging cycles",
+        "Excellent standing water capacity suitable for wetland rice crops.",
+        "Beneficial temperature transition for Kharif & Rabi cycles"
+      ],
+      "recommendations": [
+        "Priority 1: Apply Organic Manure - Add 5-10 tons of well-decomposed farmyard manure or compost per acre to replenish soil organic carbon.",
+        "Priority 2: Grow Pulse Crop - Incorporate nitrogen-fixing leguminous pulse crops (like Chickpea or Pigeonpea) in the next cultivation cycle.",
+        "Priority 3: Improve Soil Organic Matter - Practice green manuring (sowing Sunnhemp or Dhaincha and ploughing it back) to enrich soil nutrients naturally.",
+        "Priority 4: Implement Drip Irrigation - Use micro-irrigation systems to deliver water directly to the plant root zones, saving water.",
+        "Priority 5: Apply Organic Mulching - Spread a 2-3 inch layer of dry leaves or crop straw around plants to reduce soil evaporation.",
+        "Priority 6: Cultivate Drought-Tolerant Varieties - Select short-duration and drought-hardy crop varieties recommended for dry regions.",
+        "Priority 7: Monitor Drainage after Heavy Rains - Ensure temporary channels are clear of debris to prevent standing water."
+      ],
+      "suitable_crops": [
+        {
+          "crop": "Ragi",
+          "suitability": 43,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Sorghum",
+          "suitability": 32,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Pulses",
+          "suitability": 30,
+          "reason": "Highly resilient crop suited to rainfed irrigation constraints."
+        },
+        {
+          "crop": "Soybean",
+          "suitability": 22,
+          "reason": "Matches soil characteristics and water profiles."
+        }
+      ],
+      "basedOn": [
+        "Location Coordinates",
+        "Weather Parameters",
+        "Soil Type: Sandy Loam",
+        "Drainage Behaviour",
+        "Previous Crop: Rice"
+      ],
+      "missing": [
+        "Lab Test Values",
+        "pH Data",
+        "NPK Data"
+      ],
+      "weather": {
+        "temperature": 34.9,
+        "humidity": 44,
+        "rain": 0,
+        "source": "Live Open-Meteo API"
+      }
+    },
+    "inputs": {
+      "location": "Karatagi, Koppal, Karnataka",
+      "district": "Koppal",
+      "state": "Karnataka",
+      "soilType": "Sandy Loam",
+      "drainage": "Water remains for 2+ days",
+      "previousCrop": "Rice",
+      "harvestPerformance": "Very Poor",
+      "nutrientReplenishment": "Organic Manure",
+      "waterAvailability": "Rainfed Only",
+      "cultivationDuration": "10+ Years",
+      "labValues": null,
+      "latitude": 15.6081507,
+      "longitude": 76.658816
+    }
+  },
+  {
+    "id": "report_1780646739072",
+    "timestamp": "2026-06-05T08:05:39.072Z",
+    "location": "Karatagi, Koppal, Karnataka",
+    "soilType": "Black Cotton Soil",
+    "soil_condition": "Moderate",
+    "confidence": 80,
+    "report": {
+      "soil_condition": "Moderate",
+      "confidence": 80,
+      "findings": {
+        "nutrient_depletion_risk": "Medium",
+        "moisture_stress_risk": "Medium",
+        "waterlogging_risk": "Medium"
+      },
+      "reasoning": [
+        "Previous crop Wheat has a medium-high nutrient extraction profile (+2 points).",
+        "Last harvest was Very Good (+1 points). High harvest yields indicate high nutrient extraction, but suggest baseline fertile soil conditions.",
+        "Soil replenishment history: Both was applied (+0 points). Combining organic manure and chemical fertilizers provides both immediate nutrients and long-term soil health.",
+        "Land cultivated continuously for 10+ Years (+3 points). Continuous cultivation for over a decade results in intense soil fatigue and depletion risk.",
+        "Soil type is Black Cotton Soil (inherent water retention is High).",
+        "Rainwater drains rapidly next morning, indicating low storage (+3 points).",
+        "Irrigation capacity: Can Irrigate Anytime (+0 points). Continuous irrigation capability ensures low moisture stress risk.",
+        "High ambient temperature resolved (34.9°C) increases evaporation stress (+1.5 points).",
+        "Soil is clay-dominant Black Cotton Soil, which expands and seals surface channels (+3 points).",
+        "Water disappears completely, indicating perfect infiltration (0 points).",
+        "Low/No current rainfall (0mm) mitigates saturation hazards."
+      ],
+      "structured_reasoning": [
+        {
+          "finding": "Nutrient Depletion Risk",
+          "level": "Medium",
+          "factors": [
+            "Previous crop Wheat has a medium-high nutrient extraction profile (+2 points).",
+            "Last harvest was Very Good (+1 points). High harvest yields indicate high nutrient extraction, but suggest baseline fertile soil conditions.",
+            "Soil replenishment history: Both was applied (+0 points). Combining organic manure and chemical fertilizers provides both immediate nutrients and long-term soil health.",
+            "Land cultivated continuously for 10+ Years (+3 points). Continuous cultivation for over a decade results in intense soil fatigue and depletion risk."
+          ]
+        },
+        {
+          "finding": "Moisture Stress Risk",
+          "level": "Medium",
+          "factors": [
+            "Soil type is Black Cotton Soil (inherent water retention is High).",
+            "Rainwater drains rapidly next morning, indicating low storage (+3 points).",
+            "Irrigation capacity: Can Irrigate Anytime (+0 points). Continuous irrigation capability ensures low moisture stress risk.",
+            "High ambient temperature resolved (34.9°C) increases evaporation stress (+1.5 points)."
+          ]
+        },
+        {
+          "finding": "Waterlogging Risk",
+          "level": "Medium",
+          "factors": [
+            "Soil is clay-dominant Black Cotton Soil, which expands and seals surface channels (+3 points).",
+            "Water disappears completely, indicating perfect infiltration (0 points).",
+            "Low/No current rainfall (0mm) mitigates saturation hazards."
+          ]
+        }
+      ],
+      "strengths": [
+        "Extremely high moisture retention capacity, mitigating minor dry spells",
+        "High clay content with high calcium and magnesium exchange potential",
+        "Rapid drainage reduces standing waterlogged soil root rot.",
+        "Beneficial temperature transition for Kharif & Rabi cycles"
+      ],
+      "recommendations": [
+        "Priority 1: Incorporate Crop Residues - Avoid burning crop stubble; instead, shred and mix residues back into the soil to decompose.",
+        "Priority 2: Practice Crop Rotation - Rotate deep-rooted crops with shallow-rooted crops to balance nutrient extraction across soil layers.",
+        "Priority 3: Use Biofertilizers - Apply Azotobacter or Rhizobium cultures to enhance natural nitrogen fixation.",
+        "Priority 4: Adopt Conservation Tillage - Reduce tillage passes to maintain soil cover and preserve soil structure and moisture.",
+        "Priority 5: Apply Compost to Improve Retention - Incorporate compost to increase the soil's water holding capacity.",
+        "Priority 6: Monitor Drainage after Heavy Rains - Ensure temporary channels are clear of debris to prevent standing water."
+      ],
+      "suitable_crops": [
+        {
+          "crop": "Cotton",
+          "suitability": 95,
+          "reason": "Deep black cotton soils have strong moisture hold needed for cotton lint maturation."
+        },
+        {
+          "crop": "Soybean",
+          "suitability": 95,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Sunflower",
+          "suitability": 91,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Maize",
+          "suitability": 82,
+          "reason": "Matches soil characteristics and water profiles."
+        }
+      ],
+      "basedOn": [
+        "Location Coordinates",
+        "Weather Parameters",
+        "Soil Type: Black Cotton Soil",
+        "Drainage Behaviour",
+        "Previous Crop: Wheat"
+      ],
+      "missing": [
+        "Lab Test Values",
+        "pH Data",
+        "NPK Data"
+      ],
+      "weather": {
+        "temperature": 34.9,
+        "humidity": 44,
+        "rain": 0,
+        "source": "Live Open-Meteo API"
+      }
+    },
+    "inputs": {
+      "location": "Karatagi, Koppal, Karnataka",
+      "district": "Koppal",
+      "state": "Karnataka",
+      "soilType": "Black Cotton Soil",
+      "drainage": "Water disappears completely",
+      "previousCrop": "Wheat",
+      "harvestPerformance": "Very Good",
+      "nutrientReplenishment": "Both",
+      "waterAvailability": "Can Irrigate Anytime",
+      "cultivationDuration": "10+ Years",
+      "labValues": null,
+      "latitude": 15.6081507,
+      "longitude": 76.658816
+    }
+  },
+  {
+    "id": "report_1780646691948",
+    "timestamp": "2026-06-05T08:04:51.948Z",
+    "location": "Karatagi, Koppal, Karnataka",
+    "soilType": "Black Cotton Soil",
+    "soil_condition": "Moderate",
+    "confidence": 80,
+    "report": {
+      "soil_condition": "Moderate",
+      "confidence": 80,
+      "findings": {
+        "nutrient_depletion_risk": "Medium",
+        "moisture_stress_risk": "Medium",
+        "waterlogging_risk": "Medium"
+      },
+      "reasoning": [
+        "Previous crop Rice has a high nutrient extraction profile (+3 points).",
+        "Last harvest was Good (+1 points). Good harvest yields indicate normal nutrient extraction and healthy baseline fertility.",
+        "Soil replenishment history: Organic Manure was applied (+1 points). Organic Manure replenishes long-term organic carbon and improves soil structure.",
+        "Land cultivated continuously for 3–5 Years (+1 points). Medium-term cultivation begins to tap into native soil nutrient reserves.",
+        "Soil type is Black Cotton Soil (inherent water retention is High).",
+        "Rainwater drains rapidly next morning, indicating low storage (+3 points).",
+        "Irrigation capacity: Can Irrigate Anytime (+0 points). Continuous irrigation capability ensures low moisture stress risk.",
+        "High ambient temperature resolved (34.9°C) increases evaporation stress (+1.5 points).",
+        "Soil is clay-dominant Black Cotton Soil, which expands and seals surface channels (+3 points).",
+        "Water disappears completely, indicating perfect infiltration (0 points).",
+        "Low/No current rainfall (0mm) mitigates saturation hazards."
+      ],
+      "structured_reasoning": [
+        {
+          "finding": "Nutrient Depletion Risk",
+          "level": "Medium",
+          "factors": [
+            "Previous crop Rice has a high nutrient extraction profile (+3 points).",
+            "Last harvest was Good (+1 points). Good harvest yields indicate normal nutrient extraction and healthy baseline fertility.",
+            "Soil replenishment history: Organic Manure was applied (+1 points). Organic Manure replenishes long-term organic carbon and improves soil structure.",
+            "Land cultivated continuously for 3–5 Years (+1 points). Medium-term cultivation begins to tap into native soil nutrient reserves."
+          ]
+        },
+        {
+          "finding": "Moisture Stress Risk",
+          "level": "Medium",
+          "factors": [
+            "Soil type is Black Cotton Soil (inherent water retention is High).",
+            "Rainwater drains rapidly next morning, indicating low storage (+3 points).",
+            "Irrigation capacity: Can Irrigate Anytime (+0 points). Continuous irrigation capability ensures low moisture stress risk.",
+            "High ambient temperature resolved (34.9°C) increases evaporation stress (+1.5 points)."
+          ]
+        },
+        {
+          "finding": "Waterlogging Risk",
+          "level": "Medium",
+          "factors": [
+            "Soil is clay-dominant Black Cotton Soil, which expands and seals surface channels (+3 points).",
+            "Water disappears completely, indicating perfect infiltration (0 points).",
+            "Low/No current rainfall (0mm) mitigates saturation hazards."
+          ]
+        }
+      ],
+      "strengths": [
+        "Extremely high moisture retention capacity, mitigating minor dry spells",
+        "High clay content with high calcium and magnesium exchange potential",
+        "Rapid drainage reduces standing waterlogged soil root rot.",
+        "Beneficial temperature transition for Kharif & Rabi cycles"
+      ],
+      "recommendations": [
+        "Priority 1: Incorporate Crop Residues - Avoid burning crop stubble; instead, shred and mix residues back into the soil to decompose.",
+        "Priority 2: Practice Crop Rotation - Rotate deep-rooted crops with shallow-rooted crops to balance nutrient extraction across soil layers.",
+        "Priority 3: Use Biofertilizers - Apply Azotobacter or Rhizobium cultures to enhance natural nitrogen fixation.",
+        "Priority 4: Adopt Conservation Tillage - Reduce tillage passes to maintain soil cover and preserve soil structure and moisture.",
+        "Priority 5: Apply Compost to Improve Retention - Incorporate compost to increase the soil's water holding capacity.",
+        "Priority 6: Monitor Drainage after Heavy Rains - Ensure temporary channels are clear of debris to prevent standing water."
+      ],
+      "suitable_crops": [
+        {
+          "crop": "Wheat",
+          "suitability": 95,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Cotton",
+          "suitability": 95,
+          "reason": "Deep black cotton soils have strong moisture hold needed for cotton lint maturation."
+        },
+        {
+          "crop": "Soybean",
+          "suitability": 95,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Sunflower",
+          "suitability": 91,
+          "reason": "Matches soil characteristics and water profiles."
+        }
+      ],
+      "basedOn": [
+        "Location Coordinates",
+        "Weather Parameters",
+        "Soil Type: Black Cotton Soil",
+        "Drainage Behaviour",
+        "Previous Crop: Rice"
+      ],
+      "missing": [
+        "Lab Test Values",
+        "pH Data",
+        "NPK Data"
+      ],
+      "weather": {
+        "temperature": 34.9,
+        "humidity": 44,
+        "rain": 0,
+        "source": "Live Open-Meteo API"
+      }
+    },
+    "inputs": {
+      "location": "Karatagi, Koppal, Karnataka",
+      "district": "Koppal",
+      "state": "Karnataka",
+      "soilType": "Black Cotton Soil",
+      "drainage": "Water disappears completely",
+      "previousCrop": "Rice",
+      "harvestPerformance": "Good",
+      "nutrientReplenishment": "Organic Manure",
+      "waterAvailability": "Can Irrigate Anytime",
+      "cultivationDuration": "3–5 Years",
+      "labValues": null,
+      "latitude": 15.6081507,
+      "longitude": 76.658816
+    }
+  },
+  {
+    "id": "report_1780646452102",
+    "timestamp": "2026-06-05T08:00:52.102Z",
+    "location": "Karatagi, Koppal, Karnataka",
+    "soilType": "Black Cotton Soil",
+    "soil_condition": "Moderate",
+    "confidence": 80,
+    "report": {
+      "soil_condition": "Moderate",
+      "confidence": 80,
+      "findings": {
+        "nutrient_depletion_risk": "Medium",
+        "moisture_stress_risk": "Medium",
+        "waterlogging_risk": "Medium"
+      },
+      "reasoning": [
+        "Previous crop Rice has a high nutrient extraction profile (+3 points).",
+        "Last harvest was Good (+1 points). Good harvest yields indicate normal nutrient extraction and healthy baseline fertility.",
+        "Soil replenishment history: Organic Manure was applied (+1 points). Organic Manure replenishes long-term organic carbon and improves soil structure.",
+        "Land cultivated continuously for 3–5 Years (+1 points). Medium-term cultivation begins to tap into native soil nutrient reserves.",
+        "Soil type is Black Cotton Soil (inherent water retention is High).",
+        "Rainwater drains rapidly next morning, indicating low storage (+3 points).",
+        "Irrigation capacity: Can Irrigate Anytime (+0 points). Continuous irrigation capability ensures low moisture stress risk.",
+        "High ambient temperature resolved (34.9°C) increases evaporation stress (+1.5 points).",
+        "Soil is clay-dominant Black Cotton Soil, which expands and seals surface channels (+3 points).",
+        "Water disappears completely, indicating perfect infiltration (0 points).",
+        "Low/No current rainfall (0mm) mitigates saturation hazards."
+      ],
+      "structured_reasoning": [
+        {
+          "finding": "Nutrient Depletion Risk",
+          "level": "Medium",
+          "factors": [
+            "Previous crop Rice has a high nutrient extraction profile (+3 points).",
+            "Last harvest was Good (+1 points). Good harvest yields indicate normal nutrient extraction and healthy baseline fertility.",
+            "Soil replenishment history: Organic Manure was applied (+1 points). Organic Manure replenishes long-term organic carbon and improves soil structure.",
+            "Land cultivated continuously for 3–5 Years (+1 points). Medium-term cultivation begins to tap into native soil nutrient reserves."
+          ]
+        },
+        {
+          "finding": "Moisture Stress Risk",
+          "level": "Medium",
+          "factors": [
+            "Soil type is Black Cotton Soil (inherent water retention is High).",
+            "Rainwater drains rapidly next morning, indicating low storage (+3 points).",
+            "Irrigation capacity: Can Irrigate Anytime (+0 points). Continuous irrigation capability ensures low moisture stress risk.",
+            "High ambient temperature resolved (34.9°C) increases evaporation stress (+1.5 points)."
+          ]
+        },
+        {
+          "finding": "Waterlogging Risk",
+          "level": "Medium",
+          "factors": [
+            "Soil is clay-dominant Black Cotton Soil, which expands and seals surface channels (+3 points).",
+            "Water disappears completely, indicating perfect infiltration (0 points).",
+            "Low/No current rainfall (0mm) mitigates saturation hazards."
+          ]
+        }
+      ],
+      "strengths": [
+        "Extremely high moisture retention capacity, mitigating minor dry spells",
+        "High clay content with high calcium and magnesium exchange potential",
+        "Rapid drainage reduces standing waterlogged soil root rot.",
+        "Beneficial temperature transition for Kharif & Rabi cycles"
+      ],
+      "recommendations": [
+        "Priority 1: Incorporate Crop Residues - Avoid burning crop stubble; instead, shred and mix residues back into the soil to decompose.",
+        "Priority 2: Practice Crop Rotation - Rotate deep-rooted crops with shallow-rooted crops to balance nutrient extraction across soil layers.",
+        "Priority 3: Use Biofertilizers - Apply Azotobacter or Rhizobium cultures to enhance natural nitrogen fixation.",
+        "Priority 4: Adopt Conservation Tillage - Reduce tillage passes to maintain soil cover and preserve soil structure and moisture.",
+        "Priority 5: Apply Compost to Improve Retention - Incorporate compost to increase the soil's water holding capacity.",
+        "Priority 6: Monitor Drainage after Heavy Rains - Ensure temporary channels are clear of debris to prevent standing water."
+      ],
+      "suitable_crops": [
+        {
+          "crop": "Wheat",
+          "suitability": 95,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Cotton",
+          "suitability": 95,
+          "reason": "Deep black cotton soils have strong moisture hold needed for cotton lint maturation."
+        },
+        {
+          "crop": "Soybean",
+          "suitability": 95,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Sunflower",
+          "suitability": 91,
+          "reason": "Matches soil characteristics and water profiles."
+        }
+      ],
+      "basedOn": [
+        "Location Coordinates",
+        "Weather Parameters",
+        "Soil Type: Black Cotton Soil",
+        "Drainage Behaviour",
+        "Previous Crop: Rice"
+      ],
+      "missing": [
+        "Lab Test Values",
+        "pH Data",
+        "NPK Data"
+      ],
+      "weather": {
+        "temperature": 34.9,
+        "humidity": 44,
+        "rain": 0,
+        "source": "Live Open-Meteo API"
+      }
+    },
+    "inputs": {
+      "location": "Karatagi, Koppal, Karnataka",
+      "district": "Koppal",
+      "state": "Karnataka",
+      "soilType": "Black Cotton Soil",
+      "drainage": "Water disappears completely",
+      "previousCrop": "Rice",
+      "harvestPerformance": "Good",
+      "nutrientReplenishment": "Organic Manure",
+      "waterAvailability": "Can Irrigate Anytime",
+      "cultivationDuration": "3–5 Years",
+      "labValues": null,
+      "latitude": 15.6081507,
+      "longitude": 76.658816
+    }
+  },
+  {
+    "id": "report_1780646438961",
+    "timestamp": "2026-06-05T08:00:38.961Z",
+    "location": "Koppal, Karnataka",
+    "soilType": "Black Cotton Soil",
+    "soil_condition": "Moderate",
+    "confidence": 80,
+    "report": {
+      "soil_condition": "Moderate",
+      "confidence": 80,
+      "findings": {
+        "nutrient_depletion_risk": "Medium",
+        "moisture_stress_risk": "Medium",
+        "waterlogging_risk": "Medium"
+      },
+      "reasoning": [
+        "Previous crop Rice has a high nutrient extraction profile (+3 points).",
+        "Last harvest was Good (+1 points). Good harvest yields indicate normal nutrient extraction and healthy baseline fertility.",
+        "Soil replenishment history: Organic Manure was applied (+1 points). Organic Manure replenishes long-term organic carbon and improves soil structure.",
+        "Land cultivated continuously for 3–5 Years (+1 points). Medium-term cultivation begins to tap into native soil nutrient reserves.",
+        "Soil type is Black Cotton Soil (inherent water retention is High).",
+        "Rainwater drains rapidly next morning, indicating low storage (+3 points).",
+        "Irrigation capacity: Can Irrigate Anytime (+0 points). Continuous irrigation capability ensures low moisture stress risk.",
+        "High ambient temperature resolved (33.7°C) increases evaporation stress (+1.5 points).",
+        "Soil is clay-dominant Black Cotton Soil, which expands and seals surface channels (+3 points).",
+        "Water disappears completely, indicating perfect infiltration (0 points).",
+        "Low/No current rainfall (0mm) mitigates saturation hazards."
+      ],
+      "structured_reasoning": [
+        {
+          "finding": "Nutrient Depletion Risk",
+          "level": "Medium",
+          "factors": [
+            "Previous crop Rice has a high nutrient extraction profile (+3 points).",
+            "Last harvest was Good (+1 points). Good harvest yields indicate normal nutrient extraction and healthy baseline fertility.",
+            "Soil replenishment history: Organic Manure was applied (+1 points). Organic Manure replenishes long-term organic carbon and improves soil structure.",
+            "Land cultivated continuously for 3–5 Years (+1 points). Medium-term cultivation begins to tap into native soil nutrient reserves."
+          ]
+        },
+        {
+          "finding": "Moisture Stress Risk",
+          "level": "Medium",
+          "factors": [
+            "Soil type is Black Cotton Soil (inherent water retention is High).",
+            "Rainwater drains rapidly next morning, indicating low storage (+3 points).",
+            "Irrigation capacity: Can Irrigate Anytime (+0 points). Continuous irrigation capability ensures low moisture stress risk.",
+            "High ambient temperature resolved (33.7°C) increases evaporation stress (+1.5 points)."
+          ]
+        },
+        {
+          "finding": "Waterlogging Risk",
+          "level": "Medium",
+          "factors": [
+            "Soil is clay-dominant Black Cotton Soil, which expands and seals surface channels (+3 points).",
+            "Water disappears completely, indicating perfect infiltration (0 points).",
+            "Low/No current rainfall (0mm) mitigates saturation hazards."
+          ]
+        }
+      ],
+      "strengths": [
+        "Extremely high moisture retention capacity, mitigating minor dry spells",
+        "High clay content with high calcium and magnesium exchange potential",
+        "Rapid drainage reduces standing waterlogged soil root rot.",
+        "Beneficial temperature transition for Kharif & Rabi cycles"
+      ],
+      "recommendations": [
+        "Priority 1: Incorporate Crop Residues - Avoid burning crop stubble; instead, shred and mix residues back into the soil to decompose.",
+        "Priority 2: Practice Crop Rotation - Rotate deep-rooted crops with shallow-rooted crops to balance nutrient extraction across soil layers.",
+        "Priority 3: Use Biofertilizers - Apply Azotobacter or Rhizobium cultures to enhance natural nitrogen fixation.",
+        "Priority 4: Adopt Conservation Tillage - Reduce tillage passes to maintain soil cover and preserve soil structure and moisture.",
+        "Priority 5: Apply Compost to Improve Retention - Incorporate compost to increase the soil's water holding capacity.",
+        "Priority 6: Monitor Drainage after Heavy Rains - Ensure temporary channels are clear of debris to prevent standing water."
+      ],
+      "suitable_crops": [
+        {
+          "crop": "Wheat",
+          "suitability": 95,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Cotton",
+          "suitability": 95,
+          "reason": "Deep black cotton soils have strong moisture hold needed for cotton lint maturation."
+        },
+        {
+          "crop": "Soybean",
+          "suitability": 95,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Sunflower",
+          "suitability": 91,
+          "reason": "Matches soil characteristics and water profiles."
+        }
+      ],
+      "basedOn": [
+        "Location Coordinates",
+        "Weather Parameters",
+        "Soil Type: Black Cotton Soil",
+        "Drainage Behaviour",
+        "Previous Crop: Rice"
+      ],
+      "missing": [
+        "Lab Test Values",
+        "pH Data",
+        "NPK Data"
+      ],
+      "weather": {
+        "temperature": 33.7,
+        "humidity": 44,
+        "rain": 0,
+        "source": "Live Open-Meteo API"
+      }
+    },
+    "inputs": {
+      "location": "Koppal, Karnataka",
+      "district": "Koppal",
+      "state": "Karnataka",
+      "soilType": "Black Cotton Soil",
+      "drainage": "Water disappears completely",
+      "previousCrop": "Rice",
+      "harvestPerformance": "Good",
+      "nutrientReplenishment": "Organic Manure",
+      "waterAvailability": "Can Irrigate Anytime",
+      "cultivationDuration": "3–5 Years",
+      "labValues": null,
+      "latitude": 15.5748238,
+      "longitude": 76.3118494
+    }
+  },
+  {
+    "id": "report_1780643153364",
+    "timestamp": "2026-06-05T07:05:53.364Z",
+    "location": "Koppal, Karnataka",
+    "soilType": "Black Cotton Soil",
+    "soil_condition": "Moderate",
+    "confidence": 80,
+    "report": {
+      "soil_condition": "Moderate",
+      "confidence": 80,
+      "findings": {
+        "nutrient_depletion_risk": "Medium",
+        "moisture_stress_risk": "Medium",
+        "waterlogging_risk": "Medium"
+      },
+      "reasoning": [
+        "Previous crop Rice has a high nutrient extraction profile (+3 points).",
+        "Last harvest was Good (+1 points). Good harvest yields indicate normal nutrient extraction and healthy baseline fertility.",
+        "Soil replenishment history: Organic Manure was applied (+1 points). Organic Manure replenishes long-term organic carbon and improves soil structure.",
+        "Land cultivated continuously for 3–5 Years (+1 points). Medium-term cultivation begins to tap into native soil nutrient reserves.",
+        "Soil type is Black Cotton Soil (inherent water retention is High).",
+        "Rainwater drains rapidly next morning, indicating low storage (+3 points).",
+        "Irrigation capacity: Can Irrigate Anytime (+0 points). Continuous irrigation capability ensures low moisture stress risk.",
+        "High ambient temperature resolved (32.8°C) increases evaporation stress (+1.5 points).",
+        "Soil is clay-dominant Black Cotton Soil, which expands and seals surface channels (+3 points).",
+        "Water disappears completely, indicating perfect infiltration (0 points).",
+        "Low/No current rainfall (0.1mm) mitigates saturation hazards."
+      ],
+      "structured_reasoning": [
+        {
+          "finding": "Nutrient Depletion Risk",
+          "level": "Medium",
+          "factors": [
+            "Previous crop Rice has a high nutrient extraction profile (+3 points).",
+            "Last harvest was Good (+1 points). Good harvest yields indicate normal nutrient extraction and healthy baseline fertility.",
+            "Soil replenishment history: Organic Manure was applied (+1 points). Organic Manure replenishes long-term organic carbon and improves soil structure.",
+            "Land cultivated continuously for 3–5 Years (+1 points). Medium-term cultivation begins to tap into native soil nutrient reserves."
+          ]
+        },
+        {
+          "finding": "Moisture Stress Risk",
+          "level": "Medium",
+          "factors": [
+            "Soil type is Black Cotton Soil (inherent water retention is High).",
+            "Rainwater drains rapidly next morning, indicating low storage (+3 points).",
+            "Irrigation capacity: Can Irrigate Anytime (+0 points). Continuous irrigation capability ensures low moisture stress risk.",
+            "High ambient temperature resolved (32.8°C) increases evaporation stress (+1.5 points)."
+          ]
+        },
+        {
+          "finding": "Waterlogging Risk",
+          "level": "Medium",
+          "factors": [
+            "Soil is clay-dominant Black Cotton Soil, which expands and seals surface channels (+3 points).",
+            "Water disappears completely, indicating perfect infiltration (0 points).",
+            "Low/No current rainfall (0.1mm) mitigates saturation hazards."
+          ]
+        }
+      ],
+      "strengths": [
+        "Extremely high moisture retention capacity, mitigating minor dry spells",
+        "High clay content with high calcium and magnesium exchange potential",
+        "Rapid drainage reduces standing waterlogged soil root rot.",
+        "Beneficial temperature transition for Kharif & Rabi cycles"
+      ],
+      "recommendations": [
+        "Priority 1: Incorporate Crop Residues - Avoid burning crop stubble; instead, shred and mix residues back into the soil to decompose.",
+        "Priority 2: Practice Crop Rotation - Rotate deep-rooted crops with shallow-rooted crops to balance nutrient extraction across soil layers.",
+        "Priority 3: Use Biofertilizers - Apply Azotobacter or Rhizobium cultures to enhance natural nitrogen fixation.",
+        "Priority 4: Adopt Conservation Tillage - Reduce tillage passes to maintain soil cover and preserve soil structure and moisture.",
+        "Priority 5: Apply Compost to Improve Retention - Incorporate compost to increase the soil's water holding capacity.",
+        "Priority 6: Monitor Drainage after Heavy Rains - Ensure temporary channels are clear of debris to prevent standing water."
+      ],
+      "suitable_crops": [
+        {
+          "crop": "Wheat",
+          "suitability": 95,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Cotton",
+          "suitability": 95,
+          "reason": "Deep black cotton soils have strong moisture hold needed for cotton lint maturation."
+        },
+        {
+          "crop": "Soybean",
+          "suitability": 95,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Sunflower",
+          "suitability": 91,
+          "reason": "Matches soil characteristics and water profiles."
+        }
+      ],
+      "basedOn": [
+        "Location Coordinates",
+        "Weather Parameters",
+        "Soil Type: Black Cotton Soil",
+        "Drainage Behaviour",
+        "Previous Crop: Rice"
+      ],
+      "missing": [
+        "Lab Test Values",
+        "pH Data",
+        "NPK Data"
+      ],
+      "weather": {
+        "temperature": 32.8,
+        "humidity": 48,
+        "rain": 0.1,
+        "source": "Live Open-Meteo API"
+      }
+    },
+    "inputs": {
+      "location": "Koppal, Karnataka",
+      "district": "Koppal",
+      "state": "Karnataka",
+      "soilType": "Black Cotton Soil",
+      "drainage": "Water disappears completely",
+      "previousCrop": "Rice",
+      "harvestPerformance": "Good",
+      "nutrientReplenishment": "Organic Manure",
+      "waterAvailability": "Can Irrigate Anytime",
+      "cultivationDuration": "3–5 Years",
+      "labValues": null,
+      "latitude": 15.5748238,
+      "longitude": 76.3118494
+    }
+  },
+  {
+    "id": "report_1780640596700",
+    "timestamp": "2026-06-05T06:23:16.700Z",
+    "location": "Belagavi",
+    "soilType": "Black Cotton Soil",
+    "soil_condition": "Needs Improvement",
+    "confidence": 80,
+    "report": {
+      "soil_condition": "Needs Improvement",
+      "confidence": 80,
+      "findings": {
+        "nutrient_depletion_risk": "Medium",
+        "moisture_stress_risk": "Low",
+        "waterlogging_risk": "High"
+      },
+      "reasoning": [
+        "Previous crop Rice has a high nutrient extraction profile (+3 points).",
+        "Last harvest was Very Good (+1 points). High harvest yields indicate high nutrient extraction, but suggest baseline fertile soil conditions.",
+        "Soil replenishment history: Both was applied (+0 points). Combining organic manure and chemical fertilizers provides both immediate nutrients and long-term soil health.",
+        "Land cultivated continuously for 10+ Years (+3 points). Continuous cultivation for over a decade results in intense soil fatigue and depletion risk.",
+        "Soil type is Black Cotton Soil (inherent water retention is High).",
+        "Standing water remains for 2+ days, suggesting saturated pools (0 points).",
+        "Irrigation capacity: Can Irrigate Anytime (+0 points). Continuous irrigation capability ensures low moisture stress risk.",
+        "Soil is clay-dominant Black Cotton Soil, which expands and seals surface channels (+3 points).",
+        "Field shows standing pools for 2+ days next morning, showing drainage congestion (+5 points).",
+        "Low/No current rainfall (0mm) mitigates saturation hazards."
+      ],
+      "structured_reasoning": [
+        {
+          "finding": "Nutrient Depletion Risk",
+          "level": "Medium",
+          "factors": [
+            "Previous crop Rice has a high nutrient extraction profile (+3 points).",
+            "Last harvest was Very Good (+1 points). High harvest yields indicate high nutrient extraction, but suggest baseline fertile soil conditions.",
+            "Soil replenishment history: Both was applied (+0 points). Combining organic manure and chemical fertilizers provides both immediate nutrients and long-term soil health.",
+            "Land cultivated continuously for 10+ Years (+3 points). Continuous cultivation for over a decade results in intense soil fatigue and depletion risk."
+          ]
+        },
+        {
+          "finding": "Moisture Stress Risk",
+          "level": "Low",
+          "factors": [
+            "Soil type is Black Cotton Soil (inherent water retention is High).",
+            "Standing water remains for 2+ days, suggesting saturated pools (0 points).",
+            "Irrigation capacity: Can Irrigate Anytime (+0 points). Continuous irrigation capability ensures low moisture stress risk."
+          ]
+        },
+        {
+          "finding": "Waterlogging Risk",
+          "level": "High",
+          "factors": [
+            "Soil is clay-dominant Black Cotton Soil, which expands and seals surface channels (+3 points).",
+            "Field shows standing pools for 2+ days next morning, showing drainage congestion (+5 points).",
+            "Low/No current rainfall (0mm) mitigates saturation hazards."
+          ]
+        }
+      ],
+      "strengths": [
+        "Extremely high moisture retention capacity, mitigating minor dry spells",
+        "High clay content with high calcium and magnesium exchange potential",
+        "Excellent standing water capacity suitable for wetland rice crops.",
+        "Beneficial temperature transition for Kharif & Rabi cycles"
+      ],
+      "recommendations": [
+        "Priority 1: Incorporate Crop Residues - Avoid burning crop stubble; instead, shred and mix residues back into the soil to decompose.",
+        "Priority 2: Practice Crop Rotation - Rotate deep-rooted crops with shallow-rooted crops to balance nutrient extraction across soil layers.",
+        "Priority 3: Use Biofertilizers - Apply Azotobacter or Rhizobium cultures to enhance natural nitrogen fixation.",
+        "Priority 4: Create Raised Planting Beds - Cultivate crops on ridges or raised beds to keep root systems elevated above saturated soil.",
+        "Priority 5: Improve Drainage Channels - Excavate peripheral drainage ditches to steer excess water away from the cultivated field."
+      ],
+      "suitable_crops": [
+        {
+          "crop": "Rice",
+          "suitability": 95,
+          "reason": "Sowing Rice again violates crop rotation, increasing pest and disease risks."
+        },
+        {
+          "crop": "Sugarcane",
+          "suitability": 95,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Wheat",
+          "suitability": 36,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Soybean",
+          "suitability": 36,
+          "reason": "Matches soil characteristics and water profiles."
+        }
+      ],
+      "basedOn": [
+        "Location Coordinates",
+        "Weather Parameters",
+        "Soil Type: Black Cotton Soil",
+        "Drainage Behaviour",
+        "Previous Crop: Rice"
+      ],
+      "missing": [
+        "Lab Test Values",
+        "pH Data",
+        "NPK Data"
+      ],
+      "weather": {
+        "temperature": 28.3,
+        "humidity": 59,
+        "rain": 0,
+        "source": "Live Open-Meteo API"
+      }
+    },
+    "inputs": {
+      "location": "Belagavi",
+      "soilType": "Black Cotton Soil",
+      "drainage": "Water remains for 2+ days",
+      "previousCrop": "Rice",
+      "harvestPerformance": "Very Good",
+      "nutrientReplenishment": "Both",
+      "waterAvailability": "Can Irrigate Anytime",
+      "cultivationDuration": "10+ Years",
+      "labValues": null,
+      "latitude": 13.2871205,
+      "longitude": 77.595131
+    }
+  },
+  {
+    "id": "report_1780639195709",
+    "timestamp": "2026-06-05T05:59:55.709Z",
+    "location": "Belagavi",
+    "soilType": "Black Cotton Soil",
+    "soil_condition": "Moderate",
+    "confidence": 80,
+    "report": {
+      "soil_condition": "Moderate",
+      "confidence": 80,
+      "findings": {
+        "nutrient_depletion_risk": "Medium",
+        "moisture_stress_risk": "Low",
+        "waterlogging_risk": "Medium"
+      },
+      "reasoning": [
+        "Previous crop Rice has a high nutrient extraction profile (+3 points).",
+        "Last harvest was Good (+1 points). Good harvest yields indicate normal nutrient extraction and healthy baseline fertility.",
+        "Soil replenishment history: Organic Manure was applied (+1 points). Organic Manure replenishes long-term organic carbon and improves soil structure.",
+        "Land cultivated continuously for 3–5 Years (+1 points). Medium-term cultivation begins to tap into native soil nutrient reserves.",
+        "Soil type is Black Cotton Soil (inherent water retention is High).",
+        "Rainwater drains rapidly next morning, indicating low storage (+3 points).",
+        "Irrigation capacity: Can Irrigate Anytime (+0 points). Continuous irrigation capability ensures low moisture stress risk.",
+        "Soil is clay-dominant Black Cotton Soil, which expands and seals surface channels (+3 points).",
+        "Water disappears completely, indicating perfect infiltration (0 points).",
+        "Low/No current rainfall (0mm) mitigates saturation hazards."
+      ],
+      "structured_reasoning": [
+        {
+          "finding": "Nutrient Depletion Risk",
+          "level": "Medium",
+          "factors": [
+            "Previous crop Rice has a high nutrient extraction profile (+3 points).",
+            "Last harvest was Good (+1 points). Good harvest yields indicate normal nutrient extraction and healthy baseline fertility.",
+            "Soil replenishment history: Organic Manure was applied (+1 points). Organic Manure replenishes long-term organic carbon and improves soil structure.",
+            "Land cultivated continuously for 3–5 Years (+1 points). Medium-term cultivation begins to tap into native soil nutrient reserves."
+          ]
+        },
+        {
+          "finding": "Moisture Stress Risk",
+          "level": "Low",
+          "factors": [
+            "Soil type is Black Cotton Soil (inherent water retention is High).",
+            "Rainwater drains rapidly next morning, indicating low storage (+3 points).",
+            "Irrigation capacity: Can Irrigate Anytime (+0 points). Continuous irrigation capability ensures low moisture stress risk."
+          ]
+        },
+        {
+          "finding": "Waterlogging Risk",
+          "level": "Medium",
+          "factors": [
+            "Soil is clay-dominant Black Cotton Soil, which expands and seals surface channels (+3 points).",
+            "Water disappears completely, indicating perfect infiltration (0 points).",
+            "Low/No current rainfall (0mm) mitigates saturation hazards."
+          ]
+        }
+      ],
+      "strengths": [
+        "Extremely high moisture retention capacity, mitigating minor dry spells",
+        "High clay content with high calcium and magnesium exchange potential",
+        "Rapid drainage reduces standing waterlogged soil root rot.",
+        "Beneficial temperature transition for Kharif & Rabi cycles"
+      ],
+      "recommendations": [
+        "Priority 1: Incorporate Crop Residues - Avoid burning crop stubble; instead, shred and mix residues back into the soil to decompose.",
+        "Priority 2: Practice Crop Rotation - Rotate deep-rooted crops with shallow-rooted crops to balance nutrient extraction across soil layers.",
+        "Priority 3: Use Biofertilizers - Apply Azotobacter or Rhizobium cultures to enhance natural nitrogen fixation.",
+        "Priority 4: Monitor Drainage after Heavy Rains - Ensure temporary channels are clear of debris to prevent standing water."
+      ],
+      "suitable_crops": [
+        {
+          "crop": "Wheat",
+          "suitability": 95,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Cotton",
+          "suitability": 95,
+          "reason": "Deep black cotton soils have strong moisture hold needed for cotton lint maturation."
+        },
+        {
+          "crop": "Soybean",
+          "suitability": 95,
+          "reason": "Matches soil characteristics and water profiles."
+        },
+        {
+          "crop": "Sunflower",
+          "suitability": 91,
+          "reason": "Matches soil characteristics and water profiles."
+        }
+      ],
+      "basedOn": [
+        "Location Coordinates",
+        "Weather Parameters",
+        "Soil Type: Black Cotton Soil",
+        "Drainage Behaviour",
+        "Previous Crop: Rice"
+      ],
+      "missing": [
+        "Lab Test Values",
+        "pH Data",
+        "NPK Data"
+      ],
+      "weather": {
+        "temperature": 28.3,
+        "humidity": 58,
+        "rain": 0,
+        "source": "Live Open-Meteo API"
+      }
+    },
+    "inputs": {
+      "location": "Belagavi",
+      "soilType": "Black Cotton Soil",
+      "drainage": "Water disappears completely",
+      "previousCrop": "Rice",
+      "harvestPerformance": "Good",
+      "nutrientReplenishment": "Organic Manure",
+      "waterAvailability": "Can Irrigate Anytime",
+      "cultivationDuration": "3–5 Years",
+      "labValues": null,
+      "latitude": 13.287118155117227,
+      "longitude": 77.5951427507745
+    }
+  }
+]

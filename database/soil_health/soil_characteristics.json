@@ -1,0 +1,104 @@
+{
+  "Black Cotton Soil": {
+    "moisture_retention": "High",
+    "drainage_speed": "Slow",
+    "base_strengths": [
+      "Extremely high moisture retention capacity, mitigating minor dry spells",
+      "High clay content with high calcium and magnesium exchange potential"
+    ],
+    "default_suitability": {
+      "Cotton": 95, "Sugarcane": 85, "Soybean": 90, "Wheat": 80, "Rice": 65, "Groundnut": 35, "Maize": 60, "Vegetables": 50, "Pulses": 70, "Ragi": 40, "Sorghum": 80, "Mustard": 60, "Sunflower": 75, "Onion": 55, "Garlic": 60
+    }
+  },
+  "Red Loam": {
+    "moisture_retention": "Medium",
+    "drainage_speed": "Moderate",
+    "base_strengths": [
+      "Excellent soil crumb structure providing robust root anchoring",
+      "Balanced water-air pore ratios reducing risk of root suffocation"
+    ],
+    "default_suitability": {
+      "Cotton": 65, "Sugarcane": 70, "Soybean": 75, "Wheat": 75, "Rice": 50, "Groundnut": 90, "Maize": 85, "Vegetables": 85, "Pulses": 90, "Ragi": 90, "Sorghum": 80, "Mustard": 70, "Sunflower": 75, "Onion": 80, "Garlic": 75
+    }
+  },
+  "Sandy Loam": {
+    "moisture_retention": "Medium-Low",
+    "drainage_speed": "Moderate-Fast",
+    "base_strengths": [
+      "Very easy to till, reducing tractor fuel consumption",
+      "Favourable for root vegetables and tuber pegging cycles"
+    ],
+    "default_suitability": {
+      "Cotton": 50, "Sugarcane": 50, "Soybean": 60, "Wheat": 60, "Rice": 30, "Groundnut": 85, "Maize": 70, "Vegetables": 85, "Pulses": 80, "Ragi": 80, "Sorghum": 70, "Mustard": 75, "Sunflower": 70, "Onion": 85, "Garlic": 80
+    }
+  },
+  "Clay Loam": {
+    "moisture_retention": "Medium-High",
+    "drainage_speed": "Moderate-Slow",
+    "base_strengths": [
+      "Strong nutrient buffer capacity, holding fertilizers in place",
+      "Sustained moisture release during plant reproductive stages"
+    ],
+    "default_suitability": {
+      "Cotton": 80, "Sugarcane": 85, "Soybean": 85, "Wheat": 85, "Rice": 80, "Groundnut": 50, "Maize": 80, "Vegetables": 75, "Pulses": 75, "Ragi": 60, "Sorghum": 75, "Mustard": 65, "Sunflower": 80, "Onion": 65, "Garlic": 70
+    }
+  },
+  "Alluvial Soil": {
+    "moisture_retention": "Medium-High",
+    "drainage_speed": "Moderate",
+    "base_strengths": [
+      "Highly fertile deposition layers rich in potash and phosphoric acid",
+      "Extremely adaptable to intensive crop rotations and double-cropping"
+    ],
+    "default_suitability": {
+      "Cotton": 75, "Sugarcane": 90, "Soybean": 85, "Wheat": 95, "Rice": 85, "Groundnut": 70, "Maize": 90, "Vegetables": 95, "Pulses": 85, "Ragi": 75, "Sorghum": 80, "Mustard": 85, "Sunflower": 85, "Onion": 90, "Garlic": 90
+    }
+  },
+  "Lateritic Soil": {
+    "moisture_retention": "Low",
+    "drainage_speed": "Fast",
+    "base_strengths": [
+      "Rich in iron oxides and kaolinite, preventing standard soil compaction",
+      "Strong drainage profile preventing surface ponding during heavy monsoons"
+    ],
+    "default_suitability": {
+      "Cotton": 40, "Sugarcane": 45, "Soybean": 50, "Wheat": 40, "Rice": 60, "Groundnut": 65, "Maize": 60, "Vegetables": 55, "Pulses": 75, "Ragi": 80, "Sorghum": 65, "Mustard": 50, "Sunflower": 60, "Onion": 55, "Garlic": 50
+    }
+  },
+  "Black Soil": {
+    "moisture_retention": "High",
+    "drainage_speed": "Slow",
+    "base_strengths": ["Excellent moisture retention capability", "High clay content with high nutrient holding capacity"],
+    "default_suitability": { "Cotton": 90, "Sugarcane": 85, "Soybean": 80, "Wheat": 75, "Rice": 70, "Groundnut": 40, "Maize": 60, "Vegetables": 60, "Pulses": 65, "Ragi": 40, "Sorghum": 75, "Mustard": 60, "Sunflower": 70, "Onion": 55, "Garlic": 55 }
+  },
+  "Red Soil": {
+    "moisture_retention": "Medium-Low",
+    "drainage_speed": "Moderate-Fast",
+    "base_strengths": ["Excellent aeration for strong root development", "Favourable soil structure preventing root rot"],
+    "default_suitability": { "Groundnut": 90, "Pulses": 85, "Maize": 80, "Vegetables": 75, "Cotton": 60, "Rice": 40, "Sugarcane": 50, "Soybean": 65, "Wheat": 55, "Ragi": 85, "Sorghum": 75, "Mustard": 65, "Sunflower": 70, "Onion": 75, "Garlic": 70 }
+  },
+  "Loamy Soil": {
+    "moisture_retention": "Medium-High",
+    "drainage_speed": "Moderate",
+    "base_strengths": ["Balanced soil texture (sand, silt, and clay mix)", "High natural fertility and organic matter potential", "Excellent aeration and water retention balance"],
+    "default_suitability": { "Vegetables": 95, "Maize": 90, "Wheat": 90, "Pulses": 85, "Sugarcane": 80, "Cotton": 80, "Rice": 65, "Groundnut": 80, "Soybean": 85, "Ragi": 75, "Sorghum": 80, "Mustard": 75, "Sunflower": 80, "Onion": 85, "Garlic": 80 }
+  },
+  "Sandy Soil": {
+    "moisture_retention": "Low",
+    "drainage_speed": "Very Fast",
+    "base_strengths": ["Extremely easy to till and cultivate", "Rapid water infiltration preventing waterlogging"],
+    "default_suitability": { "Groundnut": 80, "Pulses": 75, "Vegetables": 60, "Maize": 50, "Rice": 15, "Sugarcane": 20, "Cotton": 40, "Soybean": 45, "Wheat": 30, "Ragi": 60, "Sorghum": 55, "Mustard": 50, "Sunflower": 55, "Onion": 70, "Garlic": 65 }
+  },
+  "Laterite Soil": {
+    "moisture_retention": "Medium-Low",
+    "drainage_speed": "Moderate-Fast",
+    "base_strengths": ["Rich in iron oxides", "Good drainage profile reducing waterlogging risks"],
+    "default_suitability": { "Pulses": 75, "Groundnut": 70, "Maize": 65, "Rice": 50, "Sugarcane": 40, "Vegetables": 60, "Cotton": 50, "Soybean": 55, "Wheat": 45, "Ragi": 75, "Sorghum": 65, "Mustard": 50, "Sunflower": 60, "Onion": 55, "Garlic": 50 }
+  },
+  "Not Sure": {
+    "moisture_retention": "Medium",
+    "drainage_speed": "Moderate",
+    "base_strengths": ["Adaptable cultivation characteristics suitable for multi-crop testing"],
+    "default_suitability": { "Pulses": 70, "Maize": 70, "Vegetables": 70, "Groundnut": 65, "Rice": 50, "Sugarcane": 50, "Cotton": 60, "Soybean": 65, "Wheat": 55, "Ragi": 65, "Sorghum": 65, "Mustard": 60, "Sunflower": 65, "Onion": 70, "Garlic": 65 }
+  }
+}
